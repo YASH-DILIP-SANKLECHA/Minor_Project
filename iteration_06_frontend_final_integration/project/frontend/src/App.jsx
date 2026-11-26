@@ -13,9 +13,10 @@ import DownloadModal from './components/DownloadModal';
 import DatasetComparisonModal from './components/DatasetComparisonModal';
 import ErrorBanner from './components/ErrorBanner';
 import ManualVerificationPanel from './components/ManualVerificationPanel';
+import OllamaDecisionPanel from './components/OllamaDecisionPanel';
 
 // Import Service Layer & Fast Dynamic Reduction Engine
-import { optimizeDataset, getModelComparison, getRefinementStatus, getManualVerification, getSavedDatasetsAndStats, submitManualVerification } from './services/api';
+import { optimizeDataset, getModelComparison, getRefinementStatus, getManualVerification, getOllamaDecisions, getSavedDatasetsAndStats, submitManualVerification } from './services/api';
 import { getPromptHistory, savePromptHistoryItem, clearPromptHistory } from './utils/storage';
 
 export default function App() {
@@ -48,6 +49,8 @@ export default function App() {
   const [manualPairs, setManualPairs] = useState(null);
   const [manualLoading, setManualLoading] = useState(false);
   const [resolvingCase, setResolvingCase] = useState(null);
+  const [ollamaDecisions, setOllamaDecisions] = useState(null);
+  const [ollamaDecisionsLoading, setOllamaDecisionsLoading] = useState(false);
 
   // Modals
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -158,6 +161,7 @@ export default function App() {
       setRawText(result.rawText);
       setOptimizationStats(result.stats);
       setManualPairs(null);
+      setOllamaDecisions(null);
 
       confetti({
         particleCount: 70,
@@ -205,6 +209,20 @@ export default function App() {
       setError(err.message || 'Unable to save the manual verification choice.');
     } finally {
       setResolvingCase(null);
+    }
+  };
+
+  const handleOpenOllamaDecisions = async () => {
+    setError('');
+    setOllamaDecisionsLoading(true);
+    try {
+      const result = await getOllamaDecisions();
+      setOllamaDecisions(result.decisions || []);
+      setTimeout(() => document.getElementById('ollama-decisions')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 0);
+    } catch (err) {
+      setError(err.message || 'Unable to load automatic contradiction decisions.');
+    } finally {
+      setOllamaDecisionsLoading(false);
     }
   };
 
@@ -322,6 +340,8 @@ export default function App() {
             manualReviewCount={optimizationStats?.manualReview || 0}
             onOpenManualVerification={handleOpenManualVerification}
             manualLoading={manualLoading}
+            onOpenOllamaDecisions={handleOpenOllamaDecisions}
+            ollamaDecisionsLoading={ollamaDecisionsLoading}
           />
         </div>
 
@@ -332,6 +352,14 @@ export default function App() {
             resolvingCase={resolvingCase}
             onResolve={handleResolveManualVerification}
             onClose={() => setManualPairs(null)}
+          />
+        </div>
+
+        <div id="ollama-decisions">
+          <OllamaDecisionPanel
+            decisions={ollamaDecisions}
+            loading={ollamaDecisionsLoading}
+            onClose={() => setOllamaDecisions(null)}
           />
         </div>
 
@@ -382,7 +410,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
           <div>
             <h3 className="font-heading font-black text-lg text-yellow-400">
-              AI DATASET OPTIMIZER
+              AI Dataset Optimization and Intelligent Data Reduction
             </h3>
             <p className="text-xs text-[#94A3B8] mt-0.5">
               Reduce the data. Preserve the intelligence.

@@ -30,7 +30,9 @@ export default function OptimizationWorkspace({
   onError,
   manualReviewCount,
   onOpenManualVerification,
-  manualLoading
+  manualLoading,
+  onOpenOllamaDecisions,
+  ollamaDecisionsLoading
 }) {
   const [inputTab, setInputTab] = useState('upload');
   const [dragActive, setDragActive] = useState(false);
@@ -287,6 +289,13 @@ export default function OptimizationWorkspace({
                   className="neo-btn neo-btn-white neo-btn-sm text-xs font-bold"
                 >
                   {manualLoading ? 'LOADING REVIEW…' : `MANUAL REVIEW PAIRS (${manualReviewCount})`}
+                </button>
+                <button
+                  onClick={onOpenOllamaDecisions}
+                  disabled={ollamaDecisionsLoading}
+                  className="neo-btn neo-btn-white neo-btn-sm text-xs font-bold"
+                >
+                  {ollamaDecisionsLoading ? 'LOADING OLLAMA DECISIONS...' : 'VIEW OLLAMA DECISIONS'}
                 </button>
               </div>
             )}

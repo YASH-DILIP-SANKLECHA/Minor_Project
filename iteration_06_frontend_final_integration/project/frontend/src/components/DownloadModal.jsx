@@ -58,7 +58,7 @@ export default function DownloadModal({
 
   const handleDownloadFullReportJson = () => {
     const jsonReport = {
-      title: "AI Dataset Optimization & Intelligent Data Reduction Report",
+      title: "AI Dataset Optimization and Intelligent Data Reduction Report",
       generatedAt: new Date().toISOString(),
       statistics: stats,
       prompt,

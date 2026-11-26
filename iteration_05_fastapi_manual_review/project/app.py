@@ -40,7 +40,7 @@ LOCATION_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
-app = FastAPI(title="INFORA Dataset Refinement Lab")
+app = FastAPI(title="AI Dataset Optimization and Intelligent Data Reduction")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],

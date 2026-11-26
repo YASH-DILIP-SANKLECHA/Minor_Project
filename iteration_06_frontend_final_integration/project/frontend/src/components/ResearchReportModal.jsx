@@ -17,7 +17,7 @@ export default function ResearchReportModal({ isOpen, onClose }) {
 
   const handleDownload = () => {
     const reportText = `AI MODEL COMPARISON REPORT: CONTEXT EFFICIENCY & LATENCY BENCHMARK
-Project: AI Dataset Optimizer ("Reduce the data. Preserve the intelligence.")
+Project: AI Dataset Optimization and Intelligent Data Reduction ("Reduce the data. Preserve the intelligence.")
 
 1. EXPERIMENT OVERVIEW
 Query: "What is artificial intelligence and what tasks can AI systems perform?"

@@ -1,0 +1,47 @@
+CLEAN SAMPLE DATASETS
+
+All non-personal statements are widely known public facts.
+The only false public statements are deliberate contradiction-test pairs.
+The only personal statements are deliberate manual-verification pairs.
+No fictional workshop, gallery, collection, sample-label, or arbitrary filler statements are included.
+
+01_india_120_lines.txt
+- Total lines: 120
+- Deliberate public Ollama contradiction pairs: 10
+- Deliberate personal manual-verification pairs: 5
+- Intended duplicate removals: 30
+- Intended lines after duplicate and Ollama decisions: 80
+- Intended final lines after all manual selections: 75
+- Repeated statements are distributed away from their originals; no adjacent reversed sentence pairs are used.
+- Remaining statements are distinct globally verifiable geography, currency, science, or arithmetic facts.
+
+02_world_geography_1000_lines.txt
+- Total lines: 1000
+- Deliberate public Ollama contradiction pairs: 20
+- Deliberate personal manual-verification pairs: 6
+- Intended duplicate removals: 274
+- Intended lines after duplicate and Ollama decisions: 706
+- Intended final lines after all manual selections: 700
+- Repeated statements are distributed away from their originals; no adjacent reversed sentence pairs are used.
+- Remaining statements are distinct globally verifiable geography, currency, science, or arithmetic facts.
+
+03_civics_history_5000_lines.txt
+- Total lines: 5000
+- Deliberate public Ollama contradiction pairs: 20
+- Deliberate personal manual-verification pairs: 10
+- Intended duplicate removals: 1970
+- Intended lines after duplicate and Ollama decisions: 3010
+- Intended final lines after all manual selections: 3000
+- Repeated statements are distributed away from their originals; no adjacent reversed sentence pairs are used.
+- Remaining statements are distinct globally verifiable geography, currency, science, or arithmetic facts.
+
+04_science_society_10000_lines.txt
+- Total lines: 10000
+- Deliberate public Ollama contradiction pairs: 20
+- Deliberate personal manual-verification pairs: 15
+- Intended duplicate removals: 3465
+- Intended lines after duplicate and Ollama decisions: 6515
+- Intended final lines after all manual selections: 6500
+- Repeated statements are distributed away from their originals; no adjacent reversed sentence pairs are used.
+- Remaining statements are distinct globally verifiable geography, currency, science, or arithmetic facts.
+

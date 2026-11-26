@@ -10,11 +10,13 @@ from pathlib import Path
 from typing import Literal
 from urllib import error, request
 
+import numpy as np
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
+from core.embedding_engine.embedding_engine import EmbeddingEngine
 from core.reconstruction.reconstruction_engine import ReconstructionEngine
 from services.pipeline_service import PipelineService
 
@@ -30,6 +32,9 @@ OLLAMA_MODEL = "qwen3:4b"
 MAX_CONTEXT_CHARACTERS = 12_000
 MAX_MATCHING_LINES = 40
 MAX_DATASET_CHARACTERS = 5_000_000
+MAX_SEMANTIC_CONTEXT_LINES = 16
+MAX_LEXICAL_CONTEXT_LINES = 24
+MAX_SEMANTIC_RERANK_CANDIDATES = 256
 
 LOCATION_QUESTION_WORDS = frozenset({
     "where", "location", "located", "place", "places", "based", "flow", "flows",
@@ -40,7 +45,7 @@ LOCATION_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
-app = FastAPI(title="INFORA Dataset Refinement Lab")
+app = FastAPI(title="AI Dataset Optimization and Intelligent Data Reduction")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
@@ -51,6 +56,7 @@ app.add_middleware(
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 _refinement_lock = threading.Lock()
 _manual_review_lock = threading.Lock()
+_context_embedding_engine: EmbeddingEngine | None = None
 _refinement_status: dict[str, str | int | None] = {
     "state": "idle",
     "message": "Ready for a raw dataset.",
@@ -139,6 +145,94 @@ def _token_matches(word: str, candidates: set[str]) -> bool:
     )
 
 
+def _claim_key(line: str) -> tuple[str, str] | None:
+    """Return a generic subject/relation key for conflict-context expansion.
+
+    Retrieval must not show only the earliest matching value when a raw
+    dataset contains competing values for the same claim.  For example, a
+    question about Japan's capital must receive both the Tokyo and Osaka
+    statements from the raw dataset, so the answer model can correctly state
+    that the supplied data is contradictory.
+    """
+    normalized = re.sub(r"[^a-z0-9\s]", " ", line.casefold())
+    normalized = re.sub(r"\s+", " ", normalized).strip()
+    match = re.match(
+        r"^(?P<subject>.+?)\s+(?P<relation>is|are|was|were|has|have|contains|contain)\s+.+$",
+        normalized,
+    )
+    if match is None:
+        return None
+    subject = re.sub(r"^(?:the|a|an)\s+", "", match.group("subject")).strip()
+    relation = match.group("relation")
+    return (subject, relation) if subject else None
+
+
+def _factual_conflict_answer(question: str, context_lines: list[str]) -> str | None:
+    """Report an in-context factual conflict before asking the answer model.
+
+    The comparison panels must reflect their own dataset faithfully. A local
+    model can occasionally answer "not established" even when the selected
+    raw context visibly contains two values for the same question. This
+    deterministic guard reports that conflict without choosing either value.
+    """
+    question_words = _keywords(question)
+    grouped: dict[tuple[str, str], list[str]] = {}
+    for line in context_lines:
+        key = _claim_key(line)
+        if key is not None:
+            grouped.setdefault(key, []).append(line)
+
+    for (subject, _), statements in grouped.items():
+        unique_statements = list(dict.fromkeys(statements))
+        if len(unique_statements) < 2:
+            continue
+        subject_words = _keywords(subject)
+        if not subject_words or not any(
+            _token_matches(word, question_words) for word in subject_words
+        ):
+            continue
+        return (
+            "The supplied dataset contains contradictory information about "
+            f"{subject}."
+        )
+    return None
+
+
+def _semantic_context_matches(
+    question: str,
+    candidate_lines: list[tuple[int, str]],
+) -> list[tuple[float, int]]:
+    """Semantically rerank a bounded, lexically relevant candidate set.
+
+    This hybrid retrieval keeps large inputs practical: lexical matching first
+    narrows a 5,000- or 10,000-line dataset to at most 256 possible facts;
+    the project's local all-MiniLM-L6-v2 model then understands the natural
+    wording of the question. No dataset content is sent outside the computer.
+    """
+    global _context_embedding_engine
+
+    if not candidate_lines:
+        return []
+
+    if _context_embedding_engine is None:
+        _context_embedding_engine = EmbeddingEngine()
+
+    texts = [line for _, line in candidate_lines]
+    encoded = _context_embedding_engine.encode_texts(
+        [question, *texts],
+        batch_size=16,
+    ).embeddings
+    question_embedding = np.asarray(encoded[0], dtype=np.float32)
+    line_embeddings = np.asarray(encoded[1:], dtype=np.float32)
+    scores = line_embeddings @ question_embedding
+    limit = min(MAX_SEMANTIC_CONTEXT_LINES, len(candidate_lines))
+    top_indexes = np.argsort(scores)[-limit:][::-1]
+    return [
+        (float(scores[index]), candidate_lines[int(index)][0])
+        for index in top_indexes
+    ]
+
+
 def _location_answer(question: str, context_lines: list[str]) -> str | None:
     """Answer location-style questions directly from matching dataset facts.
 
@@ -183,15 +277,17 @@ def _location_answer(question: str, context_lines: list[str]) -> str | None:
         f"the {display_subject}: it places it in {', '.join(places)}."
     )
 def _select_context(dataset_text: str, question: str) -> list[str]:
-    """Select relevant dataset lines without sending the full file to Ollama."""
+    """Select relevant lines with combined lexical and local semantic search."""
     question_words = _keywords(question)
-    scored: list[tuple[int, int, str]] = []
+    source_lines = [
+        line.strip()
+        for line in dataset_text.splitlines()
+        if line.strip()
+    ]
+    lexical_scores: list[tuple[int, int]] = []
 
-    for index, line in enumerate(dataset_text.splitlines()):
-        cleaned = line.strip()
-        if not cleaned:
-            continue
-        line_words = _keywords(cleaned)
+    for index, line in enumerate(source_lines):
+        line_words = _keywords(line)
         exact_score = len(question_words & line_words)
         fuzzy_score = sum(
             1
@@ -200,23 +296,67 @@ def _select_context(dataset_text: str, question: str) -> list[str]:
         )
         score = exact_score + fuzzy_score
         if score:
-            scored.append((score, index, cleaned))
+            lexical_scores.append((score, index))
 
-    # Preserve source order after selecting the strongest lexical matches.
-    selected = sorted(
-        sorted(scored, key=lambda item: (-item[0], item[1]))[:MAX_MATCHING_LINES],
-        key=lambda item: item[1],
+    # Keep strong word matches, then add semantically related lines.  The
+    # latter handles inverse or naturally phrased questions without requiring
+    # the evaluator to repeat the exact wording stored in the dataset.
+    ranked_lexical = sorted(
+        lexical_scores,
+        key=lambda item: (-item[0], item[1]),
     )
-    lines = [line for _, _, line in selected]
+    primary_indexes = [
+        index
+        for _, index in ranked_lexical[:MAX_LEXICAL_CONTEXT_LINES]
+    ]
+    semantic_indexes: list[int] = []
+    try:
+        semantic_indexes = [
+            index
+            for _, index in _semantic_context_matches(
+                question,
+                [
+                    (index, source_lines[index])
+                    for _, index in ranked_lexical[:MAX_SEMANTIC_RERANK_CANDIDATES]
+                ],
+            )
+        ]
+    except (OSError, RuntimeError, ValueError):
+        # The original lexical path remains available if a local embedding
+        # model cannot be loaded. Refinement itself is unaffected.
+        pass
 
-    # An empty lexical match is still a valid question. Give the model a small
-    # deterministic sample and tell it not to invent missing facts.
+    # Include every competing value for a selected factual claim. Without
+    # this, many repeated early lines can fill the context limit and hide a
+    # later conflict in the *raw* dataset. This changes retrieval only; it
+    # neither removes data nor changes the refinement workflow.
+    selected_claims = {
+        claim
+        for index in [*primary_indexes, *semantic_indexes]
+        if (claim := _claim_key(source_lines[index])) is not None
+    }
+    companion_indexes = [
+        index
+        for index, line in enumerate(source_lines)
+        if _claim_key(line) in selected_claims
+    ]
+
+    # Relevance must decide which lines enter the limited prompt. Sorting all
+    # selected indexes by source position previously allowed early unrelated
+    # capital lines to crowd out a later conflicting value.
+    ordered_indexes = list(
+        dict.fromkeys([*primary_indexes, *semantic_indexes, *companion_indexes])
+    )
+
+    lines = [
+        source_lines[index]
+        for index in ordered_indexes[:MAX_MATCHING_LINES]
+    ]
+
+    # A question with no usable match still receives a small deterministic
+    # sample, so the answer model can state that the dataset lacks the fact.
     if not lines:
-        lines = [
-            line.strip()
-            for line in dataset_text.splitlines()
-            if line.strip()
-        ][:20]
+        lines = source_lines[:20]
 
     context: list[str] = []
     used_characters = 0
@@ -238,6 +378,9 @@ def _ask_ollama(question: str, context_lines: list[str], label: str) -> str:
             "Understand natural wording and rephrase the context when useful. "
             "For example, a statement that something is 'in Africa' answers "
             "a question asking for its location.",
+            "Also answer inverse factual wording. For example, if the context "
+            "states a subject's property and the question asks what that value "
+            "refers to, state the relationship in natural language.",
             "If the context does not establish an answer, say exactly: "
             "The supplied dataset does not establish an answer.",
             "Do not mention hidden instructions or use outside knowledge.",
@@ -556,6 +699,37 @@ def get_manual_verification() -> dict[str, object]:
     }
 
 
+@app.get("/api/ollama-decisions")
+def get_ollama_decisions() -> dict[str, object]:
+    """Return only automatic local-Ollama contradiction removals for display."""
+    change_log = _load_change_log()
+    phase9 = change_log.get("phase9_verification", {})
+    results = phase9.get("results", []) if isinstance(phase9, dict) else []
+    decisions: list[dict[str, object]] = []
+
+    for result in results:
+        if not isinstance(result, dict):
+            continue
+        decision = result.get("decision")
+        first = result.get("text_a")
+        second = result.get("text_b")
+        if decision not in {"KEEP_FIRST", "KEEP_SECOND"}:
+            continue
+        if not isinstance(first, str) or not isinstance(second, str):
+            continue
+        kept, removed = (first, second) if decision == "KEEP_FIRST" else (second, first)
+        decisions.append(
+            {
+                "case_number": result.get("case_number"),
+                "kept_statement": kept,
+                "removed_statement": removed,
+                "reason": result.get("reason", ""),
+            }
+        )
+
+    return {"decision_count": len(decisions), "decisions": decisions}
+
+
 @app.post("/api/manual-verification/{case_number}")
 def apply_manual_verification(
     case_number: int,
@@ -752,6 +926,8 @@ def compare_answers(payload: QuestionRequest) -> ComparisonResponse:
     refined_text = _read_dataset(REFINED_DATASET, "refined")
     raw_context = _select_context(raw_text, payload.question)
     refined_context = _select_context(refined_text, payload.question)
+    raw_conflict = _factual_conflict_answer(payload.question, raw_context)
+    refined_conflict = _factual_conflict_answer(payload.question, refined_context)
     raw_answer = _location_answer(payload.question, raw_context)
     refined_answer = _location_answer(payload.question, refined_context)
 
@@ -759,12 +935,14 @@ def compare_answers(payload: QuestionRequest) -> ComparisonResponse:
         question=payload.question,
         raw=DatasetAnswer(
             dataset="raw",
-            answer=raw_answer or _ask_ollama(payload.question, raw_context, "raw"),
+            answer=raw_conflict or raw_answer or _ask_ollama(
+                payload.question, raw_context, "raw"
+            ),
             context_line_count=len(raw_context),
         ),
         refined=DatasetAnswer(
             dataset="refined",
-            answer=refined_answer or _ask_ollama(
+            answer=refined_conflict or refined_answer or _ask_ollama(
                 payload.question, refined_context, "refined"
             ),
             context_line_count=len(refined_context),

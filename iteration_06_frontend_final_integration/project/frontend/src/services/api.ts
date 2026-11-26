@@ -55,6 +55,10 @@ export async function getManualVerification() {
   return responseJson(await localRequest('/manual-verification'));
 }
 
+export async function getOllamaDecisions() {
+  return responseJson(await localRequest('/ollama-decisions'));
+}
+
 export async function submitManualVerification(caseNumber, decision) {
   return responseJson(await localRequest(`/manual-verification/${caseNumber}`, {
     method: "POST",

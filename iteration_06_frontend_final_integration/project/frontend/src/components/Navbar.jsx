@@ -52,7 +52,7 @@ export default function Navbar({ activeSection, onNavigate }) {
           </div>
           <div>
             <span className="font-heading font-black text-lg tracking-tight text-slate-900 block leading-tight">
-              AI Dataset Optimizer
+              AI Dataset Optimization and Intelligent Data Reduction
             </span>
             <span className="text-[10px] font-mono text-slate-500 block -mt-0.5">
               Dataset refinement
