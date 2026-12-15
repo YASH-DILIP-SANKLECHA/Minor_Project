@@ -1,120 +1,120 @@
-The capital of India is New Delhi.
-New Delhi is the capital of India.
-The capital of Japan is Tokyo.
-Tokyo is the capital of Japan.
 The capital of France is Paris.
-Paris is the capital of France.
 The capital of Germany is Berlin.
-Berlin is the capital of Germany.
 The capital of Italy is Rome.
-Rome is the capital of Italy.
 The capital of Spain is Madrid.
-Madrid is the capital of Spain.
 The capital of United Kingdom is London.
-London is the capital of United Kingdom.
 The capital of United States is Washington, D.C..
-Washington, D.C. is the capital of United States.
 The capital of Canada is Ottawa.
-Ottawa is the capital of Canada.
 The capital of Australia is Canberra.
-Canberra is the capital of Australia.
 The capital of China is Beijing.
-Beijing is the capital of China.
 The capital of Brazil is Brasilia.
-Brasilia is the capital of Brazil.
 The capital of Mexico is Mexico City.
-Mexico City is the capital of Mexico.
 The capital of Argentina is Buenos Aires.
-Buenos Aires is the capital of Argentina.
 The capital of Egypt is Cairo.
-Cairo is the capital of Egypt.
 The capital of Kenya is Nairobi.
-Nairobi is the capital of Kenya.
 The capital of Nigeria is Abuja.
-Abuja is the capital of Nigeria.
 The capital of United Arab Emirates is Abu Dhabi.
-Abu Dhabi is the capital of United Arab Emirates.
 The capital of Saudi Arabia is Riyadh.
-Riyadh is the capital of Saudi Arabia.
 The capital of Russia is Moscow.
-Moscow is the capital of Russia.
 The capital of South Korea is Seoul.
-Seoul is the capital of South Korea.
 The capital of Thailand is Bangkok.
-Bangkok is the capital of Thailand.
 The capital of Netherlands is Amsterdam.
+The capital of Belgium is Brussels.
+The capital of Sweden is Stockholm.
+The capital of Norway is Oslo.
+The capital of Finland is Helsinki.
+The capital of Denmark is Copenhagen.
+The capital of Poland is Warsaw.
+The capital of Greece is Athens.
+The capital of Portugal is Lisbon.
+The capital of Austria is Vienna.
+The capital of Switzerland is Bern.
+The capital of Ireland is Dublin.
+The capital of Hungary is Budapest.
+The capital of Romania is Bucharest.
+The capital of Bulgaria is Sofia.
+The capital of Pakistan is Islamabad.
+The capital of Bangladesh is Dhaka.
+The capital of Nepal is Kathmandu.
+The capital of Bhutan is Thimphu.
+The capital of Vietnam is Hanoi.
+The capital of Philippines is Manila.
+The capital of Malaysia is Kuala Lumpur.
+The capital of New Zealand is Wellington.
+The capital of Peru is Lima.
+The capital of Chile is Santiago.
+The capital of Colombia is Bogota.
+The capital of Ecuador is Quito.
+The capital of Panama is Panama City.
+The capital of Costa Rica is San Jose.
+The capital of Cuba is Havana.
+The capital of Jamaica is Kingston.
+The capital of Morocco is Rabat.
+The capital of Ghana is Accra.
+The capital of Ethiopia is Addis Ababa.
+The capital of Tanzania is Dodoma.
+The capital of Uganda is Kampala.
+The capital of Rwanda is Kigali.
+The capital of Senegal is Dakar.
+The capital of Algeria is Algiers.
+The capital of Tunisia is Tunis.
 The capital of India is New Delhi.
-New Delhi is the capital of India.
 The capital of Japan is Tokyo.
-Tokyo is the capital of Japan.
-The capital of France is Paris.
-Paris is the capital of France.
-The capital of Germany is Berlin.
-Berlin is the capital of Germany.
-The capital of Italy is Rome.
-Rome is the capital of Italy.
-The capital of Spain is Madrid.
-Madrid is the capital of Spain.
-The capital of United Kingdom is London.
-London is the capital of United Kingdom.
-The capital of United States is Washington, D.C..
-Washington, D.C. is the capital of United States.
-The capital of Canada is Ottawa.
-Ottawa is the capital of Canada.
-The capital of Australia is Canberra.
-Canberra is the capital of Australia.
-The capital of China is Beijing.
-Beijing is the capital of China.
-The capital of Brazil is Brasilia.
-Brasilia is the capital of Brazil.
-The capital of Mexico is Mexico City.
-Mexico City is the capital of Mexico.
-The capital of Argentina is Buenos Aires.
-Buenos Aires is the capital of Argentina.
-The capital of Egypt is Cairo.
-Cairo is the capital of Egypt.
-The capital of Kenya is Nairobi.
-Nairobi is the capital of Kenya.
-The capital of Nigeria is Abuja.
-Abuja is the capital of Nigeria.
-The capital of United Arab Emirates is Abu Dhabi.
-Abu Dhabi is the capital of United Arab Emirates.
-The capital of Saudi Arabia is Riyadh.
-Riyadh is the capital of Saudi Arabia.
-The capital of Russia is Moscow.
-Moscow is the capital of Russia.
-The capital of South Korea is Seoul.
-Seoul is the capital of South Korea.
-The capital of Thailand is Bangkok.
-Bangkok is the capital of Thailand.
-The capital of Netherlands is Amsterdam.
-The capital of India is New Delhi.
-The capital of India is Mumbai.
-The capital of Japan is Tokyo.
-The capital of Japan is Osaka.
 The Ganges is a river in India.
-The Ganges is a mountain in India.
 The Eiffel Tower is located in Paris, France.
-The Eiffel Tower is located in Mumbai, India.
 Water freezes at 0 degrees Celsius at standard atmospheric pressure.
-Water freezes at 100 degrees Celsius at standard atmospheric pressure.
 The Earth is the third planet from the Sun.
-The Earth is the fifth planet from the Sun.
 The Sun is a star.
-The Sun is a planet.
 The Taj Mahal is located in Agra, India.
-The Taj Mahal is located in London, England.
 The chemical formula of water is H2O.
-The chemical formula of water is CO2.
 A week contains seven days.
-A week contains twelve days.
 My dog is named Bruno.
-My dog is named Brownie.
 Our project meeting starts at 9 AM.
-Our project meeting starts at 3 PM.
 My bicycle is stored in garage A.
-My bicycle is stored in garage B.
 My emergency contact is Rohan.
-My emergency contact is Arun.
 Our home Wi-Fi password is Cedar-91.
+The capital of France is Paris.
+The capital of Germany is Berlin.
+The capital of Italy is Rome.
+The capital of Spain is Madrid.
+The capital of United Kingdom is London.
+The capital of United States is Washington, D.C..
+The capital of Canada is Ottawa.
+The capital of Australia is Canberra.
+The capital of China is Beijing.
+The capital of Brazil is Brasilia.
+The capital of Mexico is Mexico City.
+The capital of Argentina is Buenos Aires.
+The capital of Egypt is Cairo.
+The capital of Kenya is Nairobi.
+The capital of Nigeria is Abuja.
+The capital of United Arab Emirates is Abu Dhabi.
+The capital of Saudi Arabia is Riyadh.
+The capital of Russia is Moscow.
+The capital of South Korea is Seoul.
+The capital of Thailand is Bangkok.
+The capital of Netherlands is Amsterdam.
+The capital of Belgium is Brussels.
+The capital of Sweden is Stockholm.
+The capital of Norway is Oslo.
+The capital of Finland is Helsinki.
+The capital of Denmark is Copenhagen.
+The capital of Poland is Warsaw.
+The capital of Greece is Athens.
+The capital of Portugal is Lisbon.
+The capital of Austria is Vienna.
+The capital of India is Mumbai.
+The capital of Japan is Osaka.
+The Ganges is a mountain in India.
+The Eiffel Tower is located in Mumbai, India.
+Water freezes at 100 degrees Celsius at standard atmospheric pressure.
+The Earth is the fifth planet from the Sun.
+The Sun is a planet.
+The Taj Mahal is located in London, England.
+The chemical formula of water is CO2.
+A week contains twelve days.
+My dog is named Brownie.
+Our project meeting starts at 3 PM.
+My bicycle is stored in garage B.
+My emergency contact is Arun.
 Our home Wi-Fi password is Maple-62.
