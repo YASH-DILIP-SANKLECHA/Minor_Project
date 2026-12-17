@@ -218,6 +218,40 @@ def test_spelled_quantity_conflict_reaches_local_ai_verification() -> None:
     assert engine.analyze_pair(pair, first, second) is not None
 
 
+def test_same_claim_slot_reaches_verification_below_embedding_threshold() -> None:
+    """A factual value change must not be lost solely due to a low score."""
+    engine = ContradictionEngine()
+    pair = RedundancyPair(
+        information_unit_id_a="unit_001",
+        information_unit_id_b="unit_002",
+        similarity_score=0.12,
+        redundancy_score=0.12,
+        text_a="The capital of Exampleland is Example City.",
+        text_b="The capital of Exampleland is Other City.",
+    )
+    first = ExtractionResult("unit_001", pair.text_a, values=["Example City"])
+    second = ExtractionResult("unit_002", pair.text_b, values=["Other City"])
+
+    assert engine.analyze_pair(pair, first, second) is not None
+
+
+def test_written_number_above_ten_keeps_the_same_claim_relation() -> None:
+    """Quantity words such as twelve are values, not separate properties."""
+    engine = ContradictionEngine()
+    pair = RedundancyPair(
+        information_unit_id_a="unit_001",
+        information_unit_id_b="unit_002",
+        similarity_score=0.12,
+        redundancy_score=0.12,
+        text_a="A week contains seven days.",
+        text_b="A week contains twelve days.",
+    )
+    first = ExtractionResult("unit_001", pair.text_a, values=["seven"])
+    second = ExtractionResult("unit_002", pair.text_b, values=["twelve"])
+
+    assert engine.analyze_pair(pair, first, second) is not None
+
+
 def test_different_ranked_descriptions_of_one_subject_are_compared() -> None:
     """Highest/deepest claims share a rank slot and can conflict."""
     engine = ContradictionEngine()

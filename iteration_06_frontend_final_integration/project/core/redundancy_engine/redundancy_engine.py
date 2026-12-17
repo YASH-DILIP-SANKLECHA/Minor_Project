@@ -436,23 +436,47 @@ class RedundancyEngine:
             seen_text_pairs.add(text_pair)
             unique_candidates.append(pair)
 
+        # Candidate caps are required for large inputs, but they must not
+        # discard two statements that share the same claim subject.  A value
+        # change is precisely what makes a contradiction important, and can
+        # lower its embedding similarity below unrelated paraphrases.  Keep
+        # these structural candidates in their own reserved portion of the
+        # bounded queue.  This is based only on generic claim structure, not
+        # on a list of countries, landmarks, or sample-dataset facts.
+        structural_candidates: List[SimilarityPair] = []
+        general_candidates: List[SimilarityPair] = []
+        for pair in unique_candidates:
+            if self._same_claim_subject(pair.text_a, pair.text_b):
+                structural_candidates.append(pair)
+            else:
+                general_candidates.append(pair)
+
         # Factual-looking pairs are ranked before poetic or incomplete prose
-        # so they remain available when the large-input candidate cap applies.
-        unique_candidates.sort(
+        # within the general candidate queue.
+        general_candidates.sort(
             key=lambda pair: (
                 self._is_fact_like_pair(pair.text_a, pair.text_b),
                 pair.similarity_score,
             ),
             reverse=True,
         )
+        structural_candidates.sort(
+            key=lambda pair: pair.similarity_score,
+            reverse=True,
+        )
         exact_duplicate_candidates.sort(
             key=lambda pair: pair.similarity_score,
             reverse=True,
         )
+        reserved = structural_candidates[:self.max_candidate_pairs]
+        remaining_capacity = max(0, self.max_candidate_pairs - len(reserved))
+        selected_general = general_candidates[:remaining_capacity]
+        remaining_capacity -= len(selected_general)
         return (
-            unique_candidates[:self.max_candidate_pairs]
+            reserved
+            + selected_general
             + exact_duplicate_candidates[
-                : max(0, self.max_candidate_pairs - len(unique_candidates))
+                : remaining_capacity
             ]
         )
 
@@ -533,6 +557,18 @@ class RedundancyEngine:
             return ""
         subject = normalized[:match.start()].strip()
         return re.sub(r"^(?:the|a|an|my|our)\s+", "", subject)
+
+    @classmethod
+    def _same_claim_subject(cls, text_a: str, text_b: str) -> bool:
+        """Return true when two factual statements name the same subject.
+
+        This is deliberately a routing check only.  It does not assert that
+        the statements contradict; Phase 6 still requires compatible claim
+        relations and Phase 9 or manual review makes the final decision.
+        """
+        subject_a = cls._claim_subject_key(text_a)
+        subject_b = cls._claim_subject_key(text_b)
+        return bool(subject_a and subject_a == subject_b)
 
     def find_similar_pairs(
         self,

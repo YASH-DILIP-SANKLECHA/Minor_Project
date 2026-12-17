@@ -217,6 +217,49 @@ def test_factual_anchor_candidates_ignore_repeated_copies() -> None:
     assert (40, 41) in indexes
 
 
+def test_large_queue_reserves_same_subject_conflict() -> None:
+    """A lower-scoring factual conflict must survive a generic queue cap."""
+    engine = RedundancyEngine(
+        similarity_threshold=0.65,
+        redundancy_threshold=0.65,
+        max_materialized_comparisons=1,
+        max_candidate_pairs=1,
+    )
+    units = [
+        make_unit(
+            f"generic_{index}",
+            f"Unrelated factual statement {index} is recorded.",
+            [1.0, 0.0],
+            index + 1,
+        )
+        for index in range(20)
+    ]
+    units.extend([
+        make_unit(
+            "correct",
+            "The capital of Exampleland is Example City.",
+            [0.0, 1.0],
+            21,
+        ),
+        make_unit(
+            "incorrect",
+            "The capital of Exampleland is Other City.",
+            [0.0, 0.1],
+            22,
+        ),
+    ])
+
+    result = engine.analyze(units)
+
+    assert {
+        result.all_similarities[0].text_a,
+        result.all_similarities[0].text_b,
+    } == {
+        "The capital of Exampleland is Example City.",
+        "The capital of Exampleland is Other City.",
+    }
+
+
 def test_single_unit_produces_zero_comparisons() -> None:
     """Verify that one information unit cannot produce a pair."""
     engine = RedundancyEngine()

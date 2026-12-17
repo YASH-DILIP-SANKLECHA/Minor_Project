@@ -1,0 +1,43 @@
+{
+  "source": "Simple English Wikipedia MediaWiki API",
+  "source_api": "https://datasets-server.huggingface.co/rows",
+  "note": "Source-derived statements are retained exactly as collected. Only the declared public conflict pairs are intentionally false.",
+  "datasets": {
+    "02_world_geography_1000_lines.txt": {
+      "total_lines": 1000,
+      "source_statement_count": 828,
+      "source_articles": [
+        "Existing reviewed general-knowledge corpus"
+      ],
+      "public_ollama_conflict_pairs": 12,
+      "manual_review_pairs": 10,
+      "intentional_exact_duplicates": 128,
+      "expected_lines_after_automatic_refinement": 860,
+      "expected_lines_after_manual_review": 850
+    },
+    "03_civics_history_5000_lines.txt": {
+      "total_lines": 5000,
+      "source_statement_count": 3970,
+      "source_articles": [
+        "Existing reviewed general-knowledge corpus"
+      ],
+      "public_ollama_conflict_pairs": 20,
+      "manual_review_pairs": 10,
+      "intentional_exact_duplicates": 970,
+      "expected_lines_after_automatic_refinement": 4010,
+      "expected_lines_after_manual_review": 4000
+    },
+    "04_science_society_10000_lines.txt": {
+      "total_lines": 10000,
+      "source_statement_count": 7968,
+      "source_articles": [
+        "Existing reviewed general-knowledge corpus"
+      ],
+      "public_ollama_conflict_pairs": 20,
+      "manual_review_pairs": 12,
+      "intentional_exact_duplicates": 1968,
+      "expected_lines_after_automatic_refinement": 8012,
+      "expected_lines_after_manual_review": 8000
+    }
+  }
+}

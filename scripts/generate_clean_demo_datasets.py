@@ -8,6 +8,7 @@ gallery, collection, sample-label, or arbitrary filler statements are used.
 from __future__ import annotations
 
 from pathlib import Path
+import random
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -102,6 +103,14 @@ PUBLIC_CONFLICTS = [
     ("The currency of India is the Indian rupee.", "The currency of India is the Indian dollar."),
     ("The currency of Japan is the Japanese yen.", "The currency of Japan is the Japanese dollar."),
     ("The national animal of India is the Bengal tiger.", "The national animal of India is the lion."),
+    ("The Moon is Earth's natural satellite.", "The Moon is an artificial satellite."),
+    ("Jupiter is the largest planet in the Solar System.", "Jupiter is the smallest planet in the Solar System."),
+    ("Mercury is the closest planet to the Sun.", "Mercury is the farthest planet from the Sun."),
+    ("Venus is the second planet from the Sun.", "Venus is the fourth planet from the Sun."),
+    ("A byte contains eight bits.", "A byte contains sixteen bits."),
+    ("Evaporation changes a liquid into a gas.", "Evaporation changes a liquid into a solid."),
+    ("Condensation changes a gas into a liquid.", "Condensation changes a gas into a solid."),
+    ("Oxygen is required for ordinary human respiration.", "Oxygen is not required for ordinary human respiration."),
 ]
 
 MANUAL_CONFLICTS = [
@@ -120,6 +129,14 @@ MANUAL_CONFLICTS = [
     ("My preferred contact number ends in 4412.", "My preferred contact number ends in 8831."),
     ("Our project folder password is Blue-47.", "Our project folder password is Green-82."),
     ("My assigned mentor is Ananya.", "My assigned mentor is Vikram."),
+    ("My umbrella is kept in cupboard A.", "My umbrella is kept in cupboard B."),
+    ("Our lab session begins at 10 AM.", "Our lab session begins at 2 PM."),
+    ("My student ID is ST101.", "My student ID is ST202."),
+    ("Our delivery location is desk A.", "Our delivery location is desk B."),
+    ("My desk drawer key is silver.", "My desk drawer key is blue."),
+    ("Our assignment deadline is Tuesday.", "Our assignment deadline is Thursday."),
+    ("My vehicle parking slot is P12.", "My vehicle parking slot is P18."),
+    ("Our team coordinator is Neha.", "Our team coordinator is Karan."),
 ]
 
 
@@ -145,18 +162,93 @@ def canonical_public_facts() -> list[str]:
 
 
 def _arithmetic_facts() -> list[str]:
-    """Create distinct universally verifiable statements for large samples.
-
-    Arithmetic statements are factual, non-personal, and do not depend on a
-    fictional organization, collection, or unknown real-world detail. They
-    provide scale while geography, currency, landmark, and science facts stay
-    present throughout every sample.
-    """
+    """Return complete science statements; this deliberately contains no maths filler."""
+    elements = """Hydrogen:H Helium:He Lithium:Li Beryllium:Be Boron:B Carbon:C Nitrogen:N Oxygen:O Fluorine:F Neon:Ne Sodium:Na Magnesium:Mg Aluminium:Al Silicon:Si Phosphorus:P Sulfur:S Chlorine:Cl Argon:Ar Potassium:K Calcium:Ca Scandium:Sc Titanium:Ti Vanadium:V Chromium:Cr Manganese:Mn Iron:Fe Cobalt:Co Nickel:Ni Copper:Cu Zinc:Zn Gallium:Ga Germanium:Ge Arsenic:As Selenium:Se Bromine:Br Krypton:Kr Rubidium:Rb Strontium:Sr Yttrium:Y Zirconium:Zr Niobium:Nb Molybdenum:Mo Technetium:Tc Ruthenium:Ru Rhodium:Rh Palladium:Pd Silver:Ag Cadmium:Cd Indium:In Tin:Sn Antimony:Sb Tellurium:Te Iodine:I Xenon:Xe Caesium:Cs Barium:Ba Lanthanum:La Cerium:Ce Praseodymium:Pr Neodymium:Nd Promethium:Pm Samarium:Sm Europium:Eu Gadolinium:Gd Terbium:Tb Dysprosium:Dy Holmium:Ho Erbium:Er Thulium:Tm Ytterbium:Yb Lutetium:Lu Hafnium:Hf Tantalum:Ta Tungsten:W Rhenium:Re Osmium:Os Iridium:Ir Platinum:Pt Gold:Au Mercury:Hg Thallium:Tl Lead:Pb Bismuth:Bi Polonium:Po Astatine:At Radon:Rn Francium:Fr Radium:Ra Actinium:Ac Thorium:Th Protactinium:Pa Uranium:U Neptunium:Np Plutonium:Pu Americium:Am Curium:Cm Berkelium:Bk Californium:Cf Einsteinium:Es Fermium:Fm Mendelevium:Md Nobelium:No Lawrencium:Lr Rutherfordium:Rf Dubnium:Db Seaborgium:Sg Bohrium:Bh Hassium:Hs Meitnerium:Mt Darmstadtium:Ds Roentgenium:Rg Copernicium:Cn Nihonium:Nh Flerovium:Fl Moscovium:Mc Livermorium:Lv Tennessine:Ts Oganesson:Og"""
+    boundaries = ((2, 1), (10, 2), (18, 3), (36, 4), (54, 5), (86, 6), (118, 7))
     facts: list[str] = []
-    for first in range(11, 200):
-        for second in range(7, 48):
-            facts.append(f"The sum of {first} and {second} is {first + second}.")
-    return facts
+    for number, entry in enumerate(elements.split(), 1):
+        name, symbol = entry.split(":")
+        period = next(value for limit, value in boundaries if number <= limit)
+        facts.extend((
+            f"The chemical symbol of {name.lower()} is {symbol}.",
+            f"The atomic number of {name.lower()} is {number}.",
+            f"{name} is in period {period} of the periodic table.",
+            f"{name} is a chemical element.",
+        ))
+    science = [
+        "A molecule is made of two or more atoms bonded together.",
+        "An atom contains protons, neutrons, and electrons.",
+        "Protons have a positive electric charge.",
+        "Electrons have a negative electric charge.",
+        "Neutrons have no electric charge.",
+        "A chemical reaction rearranges atoms into new substances.",
+        "An acid has a pH below seven.",
+        "A neutral solution has a pH of seven.",
+        "A base has a pH above seven.",
+        "Evaporation changes a liquid into a gas.",
+        "Condensation changes a gas into a liquid.",
+        "Freezing changes a liquid into a solid.",
+        "Melting changes a solid into a liquid.",
+        "Photosynthesis uses light energy to make glucose in plants.",
+        "Cellular respiration releases energy from food in cells.",
+        "DNA stores hereditary information in living organisms.",
+        "RNA helps cells use genetic information.",
+        "The cell membrane controls movement into and out of a cell.",
+        "The nucleus contains genetic material in many cells.",
+        "Mitochondria release usable energy for many cells.",
+        "The heart pumps blood around the human body.",
+        "The lungs exchange oxygen and carbon dioxide.",
+        "The kidneys filter waste from blood.",
+        "The skeleton supports and protects the body.",
+        "The brain coordinates many functions of the nervous system.",
+        "Bacteria are single-celled organisms.",
+        "Viruses need host cells to reproduce.",
+        "Fungi include mushrooms, moulds, and yeasts.",
+        "Herbivores eat plants.",
+        "Carnivores eat animals.",
+        "Omnivores eat both plants and animals.",
+        "Decomposers break down dead organic material.",
+        "Energy is measured in joules.",
+        "Power is measured in watts.",
+        "Electric current is measured in amperes.",
+        "Electrical resistance is measured in ohms.",
+        "Voltage is measured in volts.",
+        "Mass is measured in kilograms in the SI system.",
+        "Time is measured in seconds in the SI system.",
+        "Length is measured in metres in the SI system.",
+        "Temperature is measured in kelvin in the SI system.",
+        "Frequency is measured in hertz.",
+        "Force is measured in newtons.",
+        "Pressure is measured in pascals.",
+        "A byte contains eight bits.",
+        "A bit is a binary digit.",
+        "An algorithm is a finite sequence of instructions.",
+        "A database stores structured information.",
+        "A web browser displays web pages.",
+        "An operating system manages computer hardware and software resources.",
+    ]
+    animal_groups = {
+        "mammal": "lion tiger elephant giraffe zebra horse donkey cow buffalo goat sheep dog cat rabbit camel whale dolphin bat monkey chimpanzee gorilla kangaroo koala panda bear wolf fox deer pig hippopotamus rhinoceros squirrel beaver otter seal leopard cheetah",
+        "bird": "eagle falcon hawk owl parrot pigeon sparrow crow raven swan duck goose peacock flamingo penguin ostrich emu turkey chicken kingfisher woodpecker hummingbird pelican stork heron vulture",
+        "reptile": "crocodile alligator turtle tortoise lizard gecko chameleon iguana cobra python viper rattlesnake monitor skink",
+        "amphibian": "frog toad salamander newt axolotl",
+        "fish": "salmon tuna cod sardine trout carp catfish shark ray seahorse eel clownfish angelfish goldfish mackerel swordfish",
+        "invertebrate": "butterfly bee ant beetle mosquito dragonfly grasshopper cricket spider scorpion snail slug octopus squid jellyfish starfish coral lobster crab shrimp earthworm",
+    }
+    for group, names in animal_groups.items():
+        article = "an" if group == "invertebrate" else "a"
+        for name in names.split():
+            facts.append(f"A {name} is {article} {group}.")
+    plant_groups = {
+        "flowering plant": "rose sunflower tulip daisy lily orchid hibiscus marigold jasmine lotus lavender carnation poppy dahlia geranium petunia zinnia chrysanthemum daffodil iris",
+        "tree": "oak maple pine cedar birch willow elm spruce fir cypress palm banyan neem teak eucalyptus acacia baobab redwood sequoia",
+        "fruit": "apple banana orange mango grape papaya pineapple watermelon strawberry blueberry raspberry peach pear plum cherry lemon lime coconut",
+        "vegetable": "carrot potato tomato onion garlic spinach cabbage broccoli cauliflower cucumber pumpkin pea bean radish beetroot lettuce eggplant",
+    }
+    for group, names in plant_groups.items():
+        for name in names.split():
+            facts.append(f"A {name} is a {group}.")
+    return facts + science
 
 
 def globally_known_facts(required_count: int, excluded: set[str]) -> list[str]:
@@ -213,6 +305,9 @@ def build_dataset(
         *public_false,
         *manual_second,
     ]
+    # A fixed shuffle prevents category blocks and adjacent repeats while
+    # retaining reproducible sample files for demonstrations.
+    random.Random(total * 100 + public_count * 10 + manual_count).shuffle(lines)
     if len(lines) != total:
         raise AssertionError(f"Sample has {len(lines)} lines, not {total}.")
     return lines

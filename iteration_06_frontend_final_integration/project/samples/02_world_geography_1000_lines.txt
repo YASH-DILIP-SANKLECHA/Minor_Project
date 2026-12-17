@@ -1,1000 +1,1000 @@
-The capital of Germany is Berlin.
-The capital of Italy is Rome.
-The capital of Spain is Madrid.
-The capital of United Kingdom is London.
-The capital of United States is Washington, D.C..
-The capital of Canada is Ottawa.
-The capital of Australia is Canberra.
-The capital of China is Beijing.
-The capital of Brazil is Brasilia.
-The capital of Mexico is Mexico City.
-The capital of Argentina is Buenos Aires.
-The capital of Egypt is Cairo.
-The capital of Kenya is Nairobi.
-The capital of Nigeria is Abuja.
-The capital of United Arab Emirates is Abu Dhabi.
-The capital of Saudi Arabia is Riyadh.
-The capital of Russia is Moscow.
-The capital of South Korea is Seoul.
-The capital of Thailand is Bangkok.
-The capital of Netherlands is Amsterdam.
-The capital of Belgium is Brussels.
-The capital of Sweden is Stockholm.
-The capital of Norway is Oslo.
-The capital of Finland is Helsinki.
-The capital of Denmark is Copenhagen.
-The capital of Poland is Warsaw.
+The atomic number of mercury is 80.
+Rubidium is in period 5 of the periodic table.
+Mendelevium is in period 7 of the periodic table.
+The chemical symbol of molybdenum is Mo.
+Magnesium is a chemical element.
+Gold is in period 6 of the periodic table.
+RNA helps cells use genetic information.
 The capital of Greece is Athens.
-The capital of Portugal is Lisbon.
-The capital of Austria is Vienna.
-The capital of Switzerland is Bern.
-The capital of Ireland is Dublin.
-The capital of Hungary is Budapest.
-The capital of Romania is Bucharest.
-The capital of Bulgaria is Sofia.
-The capital of Pakistan is Islamabad.
-The capital of Bangladesh is Dhaka.
-The capital of Nepal is Kathmandu.
-The capital of Bhutan is Thimphu.
-The capital of Vietnam is Hanoi.
-The capital of Philippines is Manila.
-The capital of Malaysia is Kuala Lumpur.
 The capital of New Zealand is Wellington.
-The capital of Peru is Lima.
-The capital of Chile is Santiago.
-The capital of Colombia is Bogota.
-The capital of Ecuador is Quito.
-The capital of Panama is Panama City.
-The capital of Costa Rica is San Jose.
-The capital of Cuba is Havana.
-The capital of Jamaica is Kingston.
-The capital of Morocco is Rabat.
-The capital of Ghana is Accra.
-The capital of Ethiopia is Addis Ababa.
-The capital of Tanzania is Dodoma.
-The capital of Uganda is Kampala.
-The capital of Rwanda is Kigali.
-The capital of Senegal is Dakar.
-The capital of Algeria is Algiers.
-The capital of Tunisia is Tunis.
-The currency of United States is the US dollar.
-The currency of United Kingdom is the pound sterling.
-The currency of China is the Chinese yuan.
-The currency of South Korea is the South Korean won.
-The currency of Thailand is the Thai baht.
-The currency of Russia is the Russian ruble.
-The currency of Brazil is the Brazilian real.
-The currency of Mexico is the Mexican peso.
-The currency of Canada is the Canadian dollar.
-The currency of Australia is the Australian dollar.
-The currency of New Zealand is the New Zealand dollar.
-The currency of Switzerland is the Swiss franc.
-The currency of Sweden is the Swedish krona.
-The currency of Norway is the Norwegian krone.
-The currency of Denmark is the Danish krone.
-The currency of Poland is the Polish zloty.
-The currency of Turkey is the Turkish lira.
-The currency of Saudi Arabia is the Saudi riyal.
-The currency of United Arab Emirates is the UAE dirham.
-The currency of Egypt is the Egyptian pound.
-The currency of Nigeria is the Nigerian naira.
-The currency of Kenya is the Kenyan shilling.
-The currency of South Africa is the South African rand.
-The currency of Morocco is the Moroccan dirham.
-The currency of Pakistan is the Pakistani rupee.
-The currency of Bangladesh is the Bangladeshi taka.
-The currency of Nepal is the Nepalese rupee.
-The currency of Indonesia is the Indonesian rupiah.
-The currency of Malaysia is the Malaysian ringgit.
-The currency of Singapore is the Singapore dollar.
-The currency of Philippines is the Philippine peso.
-The currency of Vietnam is the Vietnamese dong.
-The Amazon rainforest is primarily in South America.
-Mount Everest is in the Himalayas.
-The Pyramids of Giza is located in Egypt.
-The Statue of Liberty is located in New York City.
-The Colosseum is located in Rome, Italy.
-The Sydney Opera House is located in Sydney, Australia.
+A pineapple is a fruit.
 Machu Picchu is located in Peru.
-The Grand Canyon is located in Arizona, United States.
-Water is freezes at 0 degrees Celsius at standard atmospheric pressure.
-Water is boils at 100 degrees Celsius at standard atmospheric pressure.
-The Moon is Earth's natural satellite.
-Mars is often called the Red Planet.
-Jupiter is the largest planet in the Solar System.
-The human heart is four chambers.
-Gold is the chemical symbol Au.
-Oxygen is the chemical symbol O.
-A triangle is three sides.
-A week is seven days.
-The atomic number of carbon is 6.
-The atomic number of oxygen is 8.
-The atomic number of caesium is 55.
-Light is faster than sound.
-Plants is use photosynthesis to make food.
-The sum of 11 and 7 is 18.
-The sum of 11 and 8 is 19.
-The sum of 11 and 9 is 20.
-The sum of 11 and 10 is 21.
-The sum of 11 and 11 is 22.
-The sum of 11 and 12 is 23.
-The sum of 11 and 13 is 24.
-The sum of 11 and 14 is 25.
-The sum of 11 and 15 is 26.
-The sum of 11 and 16 is 27.
-The sum of 11 and 17 is 28.
-The sum of 11 and 18 is 29.
-The sum of 11 and 19 is 30.
-The sum of 11 and 20 is 31.
-The sum of 11 and 21 is 32.
-The sum of 11 and 22 is 33.
-The sum of 11 and 23 is 34.
-The sum of 11 and 24 is 35.
-The sum of 11 and 25 is 36.
-The sum of 11 and 26 is 37.
-The sum of 11 and 27 is 38.
-The sum of 11 and 28 is 39.
-The sum of 11 and 29 is 40.
-The sum of 11 and 30 is 41.
-The sum of 11 and 31 is 42.
-The sum of 11 and 32 is 43.
-The sum of 11 and 33 is 44.
-The sum of 11 and 34 is 45.
-The sum of 11 and 35 is 46.
-The sum of 11 and 36 is 47.
-The sum of 11 and 37 is 48.
-The sum of 11 and 38 is 49.
-The sum of 11 and 39 is 50.
-The sum of 11 and 40 is 51.
-The sum of 11 and 41 is 52.
-The sum of 11 and 42 is 53.
-The sum of 11 and 43 is 54.
-The sum of 11 and 44 is 55.
-The sum of 11 and 45 is 56.
-The sum of 11 and 46 is 57.
-The sum of 11 and 47 is 58.
-The sum of 12 and 7 is 19.
-The sum of 12 and 8 is 20.
-The sum of 12 and 9 is 21.
-The sum of 12 and 10 is 22.
-The sum of 12 and 11 is 23.
-The sum of 12 and 12 is 24.
-The sum of 12 and 13 is 25.
-The sum of 12 and 14 is 26.
-The sum of 12 and 15 is 27.
-The sum of 12 and 16 is 28.
-The sum of 12 and 17 is 29.
-The sum of 12 and 18 is 30.
-The sum of 12 and 19 is 31.
-The sum of 12 and 20 is 32.
-The sum of 12 and 21 is 33.
-The sum of 12 and 22 is 34.
-The sum of 12 and 23 is 35.
-The sum of 12 and 24 is 36.
-The sum of 12 and 25 is 37.
-The sum of 12 and 26 is 38.
-The sum of 12 and 27 is 39.
-The sum of 12 and 28 is 40.
-The sum of 12 and 29 is 41.
-The sum of 12 and 30 is 42.
-The sum of 12 and 31 is 43.
-The sum of 12 and 32 is 44.
-The sum of 12 and 33 is 45.
-The sum of 12 and 34 is 46.
-The sum of 12 and 35 is 47.
-The sum of 12 and 36 is 48.
-The sum of 12 and 37 is 49.
-The sum of 12 and 38 is 50.
-The sum of 12 and 39 is 51.
-The sum of 12 and 40 is 52.
-The sum of 12 and 41 is 53.
-The sum of 12 and 42 is 54.
-The sum of 12 and 43 is 55.
-The sum of 12 and 44 is 56.
-The sum of 12 and 45 is 57.
-The sum of 12 and 46 is 58.
-The sum of 12 and 47 is 59.
-The sum of 13 and 7 is 20.
-The sum of 13 and 8 is 21.
-The sum of 13 and 9 is 22.
-The sum of 13 and 10 is 23.
-The sum of 13 and 11 is 24.
-The sum of 13 and 12 is 25.
-The sum of 13 and 13 is 26.
-The sum of 13 and 14 is 27.
-The sum of 13 and 15 is 28.
-The sum of 13 and 16 is 29.
-The sum of 13 and 17 is 30.
-The sum of 13 and 18 is 31.
-The sum of 13 and 19 is 32.
-The sum of 13 and 20 is 33.
-The sum of 13 and 21 is 34.
-The sum of 13 and 22 is 35.
-The sum of 13 and 23 is 36.
-The sum of 13 and 24 is 37.
-The sum of 13 and 25 is 38.
-The sum of 13 and 26 is 39.
-The sum of 13 and 27 is 40.
-The sum of 13 and 28 is 41.
-The sum of 13 and 29 is 42.
-The sum of 13 and 30 is 43.
-The sum of 13 and 31 is 44.
-The sum of 13 and 32 is 45.
-The sum of 13 and 33 is 46.
-The sum of 13 and 34 is 47.
-The sum of 13 and 35 is 48.
-The sum of 13 and 36 is 49.
-The sum of 13 and 37 is 50.
-The sum of 13 and 38 is 51.
-The sum of 13 and 39 is 52.
-The sum of 13 and 40 is 53.
-The sum of 13 and 41 is 54.
-The sum of 13 and 42 is 55.
-The sum of 13 and 43 is 56.
-The sum of 13 and 44 is 57.
-The sum of 13 and 45 is 58.
-The sum of 13 and 46 is 59.
-The sum of 13 and 47 is 60.
-The sum of 14 and 7 is 21.
-The sum of 14 and 8 is 22.
-The sum of 14 and 9 is 23.
-The sum of 14 and 10 is 24.
-The sum of 14 and 11 is 25.
-The sum of 14 and 12 is 26.
-The sum of 14 and 13 is 27.
-The sum of 14 and 14 is 28.
-The sum of 14 and 15 is 29.
-The sum of 14 and 16 is 30.
-The sum of 14 and 17 is 31.
-The sum of 14 and 18 is 32.
-The sum of 14 and 19 is 33.
-The sum of 14 and 20 is 34.
-The sum of 14 and 21 is 35.
-The sum of 14 and 22 is 36.
-The sum of 14 and 23 is 37.
-The sum of 14 and 24 is 38.
-The sum of 14 and 25 is 39.
-The sum of 14 and 26 is 40.
-The sum of 14 and 27 is 41.
-The sum of 14 and 28 is 42.
-The sum of 14 and 29 is 43.
-The sum of 14 and 30 is 44.
-The sum of 14 and 31 is 45.
-The sum of 14 and 32 is 46.
-The sum of 14 and 33 is 47.
-The sum of 14 and 34 is 48.
-The sum of 14 and 35 is 49.
-The sum of 14 and 36 is 50.
-The sum of 14 and 37 is 51.
-The sum of 14 and 38 is 52.
-The sum of 14 and 39 is 53.
-The sum of 14 and 40 is 54.
-The sum of 14 and 41 is 55.
-The sum of 14 and 42 is 56.
-The sum of 14 and 43 is 57.
-The sum of 14 and 44 is 58.
-The sum of 14 and 45 is 59.
-The sum of 14 and 46 is 60.
-The sum of 14 and 47 is 61.
-The sum of 15 and 7 is 22.
-The sum of 15 and 8 is 23.
-The sum of 15 and 9 is 24.
-The sum of 15 and 10 is 25.
-The sum of 15 and 11 is 26.
-The sum of 15 and 12 is 27.
-The sum of 15 and 13 is 28.
-The sum of 15 and 14 is 29.
-The sum of 15 and 15 is 30.
-The sum of 15 and 16 is 31.
-The sum of 15 and 17 is 32.
-The sum of 15 and 18 is 33.
-The sum of 15 and 19 is 34.
-The sum of 15 and 20 is 35.
-The sum of 15 and 21 is 36.
-The sum of 15 and 22 is 37.
-The sum of 15 and 23 is 38.
-The sum of 15 and 24 is 39.
-The sum of 15 and 25 is 40.
-The sum of 15 and 26 is 41.
-The sum of 15 and 27 is 42.
-The sum of 15 and 28 is 43.
-The sum of 15 and 29 is 44.
-The sum of 15 and 30 is 45.
-The sum of 15 and 31 is 46.
-The sum of 15 and 32 is 47.
-The sum of 15 and 33 is 48.
-The sum of 15 and 34 is 49.
-The sum of 15 and 35 is 50.
-The sum of 15 and 36 is 51.
-The sum of 15 and 37 is 52.
-The sum of 15 and 38 is 53.
-The sum of 15 and 39 is 54.
-The sum of 15 and 40 is 55.
-The sum of 15 and 41 is 56.
-The sum of 15 and 42 is 57.
-The sum of 15 and 43 is 58.
-The sum of 15 and 44 is 59.
-The sum of 15 and 45 is 60.
-The sum of 15 and 46 is 61.
-The sum of 15 and 47 is 62.
-The sum of 16 and 7 is 23.
-The sum of 16 and 8 is 24.
-The sum of 16 and 9 is 25.
-The sum of 16 and 10 is 26.
-The sum of 16 and 11 is 27.
-The sum of 16 and 12 is 28.
-The sum of 16 and 13 is 29.
-The sum of 16 and 14 is 30.
-The sum of 16 and 15 is 31.
-The sum of 16 and 16 is 32.
-The sum of 16 and 17 is 33.
-The sum of 16 and 18 is 34.
-The sum of 16 and 19 is 35.
-The sum of 16 and 20 is 36.
-The sum of 16 and 21 is 37.
-The sum of 16 and 22 is 38.
-The sum of 16 and 23 is 39.
-The sum of 16 and 24 is 40.
-The sum of 16 and 25 is 41.
-The sum of 16 and 26 is 42.
-The sum of 16 and 27 is 43.
-The sum of 16 and 28 is 44.
-The sum of 16 and 29 is 45.
-The sum of 16 and 30 is 46.
-The sum of 16 and 31 is 47.
-The sum of 16 and 32 is 48.
-The sum of 16 and 33 is 49.
-The sum of 16 and 34 is 50.
-The sum of 16 and 35 is 51.
-The sum of 16 and 36 is 52.
-The sum of 16 and 37 is 53.
-The sum of 16 and 38 is 54.
-The sum of 16 and 39 is 55.
-The sum of 16 and 40 is 56.
-The sum of 16 and 41 is 57.
-The sum of 16 and 42 is 58.
-The sum of 16 and 43 is 59.
-The sum of 16 and 44 is 60.
-The sum of 16 and 45 is 61.
-The sum of 16 and 46 is 62.
-The sum of 16 and 47 is 63.
-The sum of 17 and 7 is 24.
-The sum of 17 and 8 is 25.
-The sum of 17 and 9 is 26.
-The sum of 17 and 10 is 27.
-The sum of 17 and 11 is 28.
-The sum of 17 and 12 is 29.
-The sum of 17 and 13 is 30.
-The sum of 17 and 14 is 31.
-The sum of 17 and 15 is 32.
-The sum of 17 and 16 is 33.
-The sum of 17 and 17 is 34.
-The sum of 17 and 18 is 35.
-The sum of 17 and 19 is 36.
-The sum of 17 and 20 is 37.
-The sum of 17 and 21 is 38.
-The sum of 17 and 22 is 39.
-The sum of 17 and 23 is 40.
-The sum of 17 and 24 is 41.
-The sum of 17 and 25 is 42.
-The sum of 17 and 26 is 43.
-The sum of 17 and 27 is 44.
-The sum of 17 and 28 is 45.
-The sum of 17 and 29 is 46.
-The sum of 17 and 30 is 47.
-The sum of 17 and 31 is 48.
-The sum of 17 and 32 is 49.
-The sum of 17 and 33 is 50.
-The sum of 17 and 34 is 51.
-The sum of 17 and 35 is 52.
-The sum of 17 and 36 is 53.
-The sum of 17 and 37 is 54.
-The sum of 17 and 38 is 55.
-The sum of 17 and 39 is 56.
-The sum of 17 and 40 is 57.
-The sum of 17 and 41 is 58.
-The sum of 17 and 42 is 59.
-The sum of 17 and 43 is 60.
-The sum of 17 and 44 is 61.
-The sum of 17 and 45 is 62.
-The sum of 17 and 46 is 63.
-The sum of 17 and 47 is 64.
-The sum of 18 and 7 is 25.
-The sum of 18 and 8 is 26.
-The sum of 18 and 9 is 27.
-The sum of 18 and 10 is 28.
-The sum of 18 and 11 is 29.
-The sum of 18 and 12 is 30.
-The sum of 18 and 13 is 31.
-The sum of 18 and 14 is 32.
-The sum of 18 and 15 is 33.
-The sum of 18 and 16 is 34.
-The sum of 18 and 17 is 35.
-The sum of 18 and 18 is 36.
-The sum of 18 and 19 is 37.
-The sum of 18 and 20 is 38.
-The sum of 18 and 21 is 39.
-The sum of 18 and 22 is 40.
-The sum of 18 and 23 is 41.
-The sum of 18 and 24 is 42.
-The sum of 18 and 25 is 43.
-The sum of 18 and 26 is 44.
-The sum of 18 and 27 is 45.
-The sum of 18 and 28 is 46.
-The sum of 18 and 29 is 47.
-The sum of 18 and 30 is 48.
-The sum of 18 and 31 is 49.
-The sum of 18 and 32 is 50.
-The sum of 18 and 33 is 51.
-The sum of 18 and 34 is 52.
-The sum of 18 and 35 is 53.
-The sum of 18 and 36 is 54.
-The sum of 18 and 37 is 55.
-The sum of 18 and 38 is 56.
-The sum of 18 and 39 is 57.
-The sum of 18 and 40 is 58.
-The sum of 18 and 41 is 59.
-The sum of 18 and 42 is 60.
-The sum of 18 and 43 is 61.
-The sum of 18 and 44 is 62.
-The sum of 18 and 45 is 63.
-The sum of 18 and 46 is 64.
-The sum of 18 and 47 is 65.
-The sum of 19 and 7 is 26.
-The sum of 19 and 8 is 27.
-The sum of 19 and 9 is 28.
-The sum of 19 and 10 is 29.
-The sum of 19 and 11 is 30.
-The sum of 19 and 12 is 31.
-The sum of 19 and 13 is 32.
-The sum of 19 and 14 is 33.
-The sum of 19 and 15 is 34.
-The sum of 19 and 16 is 35.
-The sum of 19 and 17 is 36.
-The sum of 19 and 18 is 37.
-The sum of 19 and 19 is 38.
-The sum of 19 and 20 is 39.
-The sum of 19 and 21 is 40.
-The sum of 19 and 22 is 41.
-The sum of 19 and 23 is 42.
-The sum of 19 and 24 is 43.
-The sum of 19 and 25 is 44.
-The sum of 19 and 26 is 45.
-The sum of 19 and 27 is 46.
-The sum of 19 and 28 is 47.
-The sum of 19 and 29 is 48.
-The sum of 19 and 30 is 49.
-The sum of 19 and 31 is 50.
-The sum of 19 and 32 is 51.
-The sum of 19 and 33 is 52.
-The sum of 19 and 34 is 53.
-The sum of 19 and 35 is 54.
-The sum of 19 and 36 is 55.
-The sum of 19 and 37 is 56.
-The sum of 19 and 38 is 57.
-The sum of 19 and 39 is 58.
-The sum of 19 and 40 is 59.
-The sum of 19 and 41 is 60.
-The sum of 19 and 42 is 61.
-The sum of 19 and 43 is 62.
-The sum of 19 and 44 is 63.
-The sum of 19 and 45 is 64.
-The sum of 19 and 46 is 65.
-The sum of 19 and 47 is 66.
-The sum of 20 and 7 is 27.
-The sum of 20 and 8 is 28.
-The sum of 20 and 9 is 29.
-The sum of 20 and 10 is 30.
-The sum of 20 and 11 is 31.
-The sum of 20 and 12 is 32.
-The sum of 20 and 13 is 33.
-The sum of 20 and 14 is 34.
-The sum of 20 and 15 is 35.
-The sum of 20 and 16 is 36.
-The sum of 20 and 17 is 37.
-The sum of 20 and 18 is 38.
-The sum of 20 and 19 is 39.
-The sum of 20 and 20 is 40.
-The sum of 20 and 21 is 41.
-The sum of 20 and 22 is 42.
-The sum of 20 and 23 is 43.
-The sum of 20 and 24 is 44.
-The sum of 20 and 25 is 45.
-The sum of 20 and 26 is 46.
-The sum of 20 and 27 is 47.
-The sum of 20 and 28 is 48.
-The sum of 20 and 29 is 49.
-The sum of 20 and 30 is 50.
-The sum of 20 and 31 is 51.
-The sum of 20 and 32 is 52.
-The sum of 20 and 33 is 53.
-The sum of 20 and 34 is 54.
-The sum of 20 and 35 is 55.
-The sum of 20 and 36 is 56.
-The sum of 20 and 37 is 57.
-The sum of 20 and 38 is 58.
-The sum of 20 and 39 is 59.
-The sum of 20 and 40 is 60.
-The sum of 20 and 41 is 61.
-The sum of 20 and 42 is 62.
-The sum of 20 and 43 is 63.
-The sum of 20 and 44 is 64.
-The sum of 20 and 45 is 65.
-The sum of 20 and 46 is 66.
-The sum of 20 and 47 is 67.
-The sum of 21 and 7 is 28.
-The sum of 21 and 8 is 29.
-The sum of 21 and 9 is 30.
-The sum of 21 and 10 is 31.
-The sum of 21 and 11 is 32.
-The sum of 21 and 12 is 33.
-The sum of 21 and 13 is 34.
-The sum of 21 and 14 is 35.
-The sum of 21 and 15 is 36.
-The sum of 21 and 16 is 37.
-The sum of 21 and 17 is 38.
-The sum of 21 and 18 is 39.
-The sum of 21 and 19 is 40.
-The sum of 21 and 20 is 41.
-The sum of 21 and 21 is 42.
-The sum of 21 and 22 is 43.
-The sum of 21 and 23 is 44.
-The sum of 21 and 24 is 45.
-The sum of 21 and 25 is 46.
-The sum of 21 and 26 is 47.
-The sum of 21 and 27 is 48.
-The sum of 21 and 28 is 49.
-The sum of 21 and 29 is 50.
-The sum of 21 and 30 is 51.
-The sum of 21 and 31 is 52.
-The sum of 21 and 32 is 53.
-The sum of 21 and 33 is 54.
-The sum of 21 and 34 is 55.
-The sum of 21 and 35 is 56.
-The sum of 21 and 36 is 57.
-The sum of 21 and 37 is 58.
-The sum of 21 and 38 is 59.
-The sum of 21 and 39 is 60.
-The sum of 21 and 40 is 61.
-The sum of 21 and 41 is 62.
-The sum of 21 and 42 is 63.
-The sum of 21 and 43 is 64.
-The sum of 21 and 44 is 65.
-The sum of 21 and 45 is 66.
-The sum of 21 and 46 is 67.
-The sum of 21 and 47 is 68.
-The sum of 22 and 7 is 29.
-The sum of 22 and 8 is 30.
-The sum of 22 and 9 is 31.
-The sum of 22 and 10 is 32.
-The sum of 22 and 11 is 33.
-The sum of 22 and 12 is 34.
-The sum of 22 and 13 is 35.
-The sum of 22 and 14 is 36.
-The sum of 22 and 15 is 37.
-The sum of 22 and 16 is 38.
-The sum of 22 and 17 is 39.
-The sum of 22 and 18 is 40.
-The sum of 22 and 19 is 41.
-The sum of 22 and 20 is 42.
-The sum of 22 and 21 is 43.
-The sum of 22 and 22 is 44.
-The sum of 22 and 23 is 45.
-The sum of 22 and 24 is 46.
-The sum of 22 and 25 is 47.
-The sum of 22 and 26 is 48.
-The sum of 22 and 27 is 49.
-The sum of 22 and 28 is 50.
-The sum of 22 and 29 is 51.
-The sum of 22 and 30 is 52.
-The sum of 22 and 31 is 53.
-The sum of 22 and 32 is 54.
-The sum of 22 and 33 is 55.
-The sum of 22 and 34 is 56.
-The sum of 22 and 35 is 57.
-The sum of 22 and 36 is 58.
-The sum of 22 and 37 is 59.
-The sum of 22 and 38 is 60.
-The sum of 22 and 39 is 61.
-The sum of 22 and 40 is 62.
-The sum of 22 and 41 is 63.
-The sum of 22 and 42 is 64.
-The sum of 22 and 43 is 65.
-The sum of 22 and 44 is 66.
-The sum of 22 and 45 is 67.
-The sum of 22 and 46 is 68.
-The sum of 22 and 47 is 69.
-The sum of 23 and 7 is 30.
-The sum of 23 and 8 is 31.
-The sum of 23 and 9 is 32.
-The sum of 23 and 10 is 33.
-The sum of 23 and 11 is 34.
-The sum of 23 and 12 is 35.
-The sum of 23 and 13 is 36.
-The sum of 23 and 14 is 37.
-The sum of 23 and 15 is 38.
-The sum of 23 and 16 is 39.
-The sum of 23 and 17 is 40.
-The sum of 23 and 18 is 41.
-The sum of 23 and 19 is 42.
-The sum of 23 and 20 is 43.
-The sum of 23 and 21 is 44.
-The sum of 23 and 22 is 45.
-The sum of 23 and 23 is 46.
-The sum of 23 and 24 is 47.
-The sum of 23 and 25 is 48.
-The sum of 23 and 26 is 49.
-The sum of 23 and 27 is 50.
-The sum of 23 and 28 is 51.
-The sum of 23 and 29 is 52.
-The sum of 23 and 30 is 53.
-The sum of 23 and 31 is 54.
-The sum of 23 and 32 is 55.
-The sum of 23 and 33 is 56.
-The sum of 23 and 34 is 57.
-The sum of 23 and 35 is 58.
-The sum of 23 and 36 is 59.
-The sum of 23 and 37 is 60.
-The sum of 23 and 38 is 61.
-The sum of 23 and 39 is 62.
-The sum of 23 and 40 is 63.
-The sum of 23 and 41 is 64.
-The sum of 23 and 42 is 65.
-The sum of 23 and 43 is 66.
-The sum of 23 and 44 is 67.
-The sum of 23 and 45 is 68.
-The sum of 23 and 46 is 69.
-The sum of 23 and 47 is 70.
-The sum of 24 and 7 is 31.
-The sum of 24 and 8 is 32.
-The sum of 24 and 9 is 33.
-The sum of 24 and 10 is 34.
-The sum of 24 and 11 is 35.
-The sum of 24 and 12 is 36.
-The sum of 24 and 13 is 37.
-The sum of 24 and 14 is 38.
-The sum of 24 and 15 is 39.
-The sum of 24 and 16 is 40.
-The sum of 24 and 17 is 41.
-The sum of 24 and 18 is 42.
-The sum of 24 and 19 is 43.
-The sum of 24 and 20 is 44.
-The sum of 24 and 21 is 45.
-The sum of 24 and 22 is 46.
-The sum of 24 and 23 is 47.
-The sum of 24 and 24 is 48.
-The sum of 24 and 25 is 49.
-The sum of 24 and 26 is 50.
-The sum of 24 and 27 is 51.
-The sum of 24 and 28 is 52.
-The sum of 24 and 29 is 53.
-The sum of 24 and 30 is 54.
-The sum of 24 and 31 is 55.
-The sum of 24 and 32 is 56.
-The sum of 24 and 33 is 57.
-The capital of India is New Delhi.
-The capital of Japan is Tokyo.
-The Ganges is a river in India.
-The Eiffel Tower is located in Paris, France.
-Water freezes at 0 degrees Celsius at standard atmospheric pressure.
-The Earth is the third planet from the Sun.
-The Sun is a star.
-The Taj Mahal is located in Agra, India.
-The chemical formula of water is H2O.
-A week contains seven days.
-Gold has the chemical symbol Au.
-The Sahara is a desert in Africa.
-The Nile is a major river in Africa.
-The Great Wall of China is located in China.
-Mount Everest is the highest mountain above sea level.
-The Pacific Ocean is the largest ocean on Earth.
-The capital of France is Paris.
-The currency of India is the Indian rupee.
-The currency of Japan is the Japanese yen.
-The national animal of India is the Bengal tiger.
-My dog is named Bruno.
-Our project meeting starts at 9 AM.
-My bicycle is stored in garage A.
-My emergency contact is Rohan.
+The currency of South Korea is the South Korean won.
+A penguin is a bird.
+Actinium is a chemical element.
 Our home Wi-Fi password is Cedar-91.
-My locker code is 4102.
-The capital of Germany is Berlin.
-The capital of Italy is Rome.
-The capital of Spain is Madrid.
-The capital of United Kingdom is London.
-The capital of United States is Washington, D.C..
-The capital of Canada is Ottawa.
-The capital of Australia is Canberra.
-The capital of China is Beijing.
-The capital of Brazil is Brasilia.
-The capital of Mexico is Mexico City.
-The capital of Argentina is Buenos Aires.
-The capital of Egypt is Cairo.
-The capital of Kenya is Nairobi.
-The capital of Nigeria is Abuja.
-The capital of United Arab Emirates is Abu Dhabi.
-The capital of Saudi Arabia is Riyadh.
-The capital of Russia is Moscow.
-The capital of South Korea is Seoul.
-The capital of Thailand is Bangkok.
-The capital of Netherlands is Amsterdam.
-The capital of Belgium is Brussels.
-The capital of Sweden is Stockholm.
-The capital of Norway is Oslo.
-The capital of Finland is Helsinki.
-The capital of Denmark is Copenhagen.
-The capital of Poland is Warsaw.
-The capital of Greece is Athens.
-The capital of Portugal is Lisbon.
-The capital of Austria is Vienna.
-The capital of Switzerland is Bern.
-The capital of Ireland is Dublin.
-The capital of Hungary is Budapest.
-The capital of Romania is Bucharest.
-The capital of Bulgaria is Sofia.
-The capital of Pakistan is Islamabad.
-The capital of Bangladesh is Dhaka.
-The capital of Nepal is Kathmandu.
-The capital of Bhutan is Thimphu.
-The capital of Vietnam is Hanoi.
-The capital of Philippines is Manila.
-The capital of Malaysia is Kuala Lumpur.
-The capital of New Zealand is Wellington.
-The capital of Peru is Lima.
-The capital of Chile is Santiago.
-The capital of Colombia is Bogota.
-The capital of Ecuador is Quito.
-The capital of Panama is Panama City.
-The capital of Costa Rica is San Jose.
-The capital of Cuba is Havana.
-The capital of Jamaica is Kingston.
-The capital of Morocco is Rabat.
-The capital of Ghana is Accra.
-The capital of Ethiopia is Addis Ababa.
-The capital of Tanzania is Dodoma.
-The capital of Uganda is Kampala.
-The capital of Rwanda is Kigali.
-The capital of Senegal is Dakar.
-The capital of Algeria is Algiers.
-The capital of Tunisia is Tunis.
-The currency of United States is the US dollar.
-The currency of United Kingdom is the pound sterling.
-The currency of China is the Chinese yuan.
-The currency of South Korea is the South Korean won.
-The currency of Thailand is the Thai baht.
-The currency of Russia is the Russian ruble.
-The currency of Brazil is the Brazilian real.
-The currency of Mexico is the Mexican peso.
-The currency of Canada is the Canadian dollar.
-The currency of Australia is the Australian dollar.
-The currency of New Zealand is the New Zealand dollar.
-The currency of Switzerland is the Swiss franc.
-The currency of Sweden is the Swedish krona.
-The currency of Norway is the Norwegian krone.
-The currency of Denmark is the Danish krone.
 The currency of Poland is the Polish zloty.
-The currency of Turkey is the Turkish lira.
-The currency of Saudi Arabia is the Saudi riyal.
-The currency of United Arab Emirates is the UAE dirham.
-The currency of Egypt is the Egyptian pound.
-The currency of Nigeria is the Nigerian naira.
-The currency of Kenya is the Kenyan shilling.
-The currency of South Africa is the South African rand.
-The currency of Morocco is the Moroccan dirham.
-The currency of Pakistan is the Pakistani rupee.
-The currency of Bangladesh is the Bangladeshi taka.
-The currency of Nepal is the Nepalese rupee.
-The currency of Indonesia is the Indonesian rupiah.
-The currency of Malaysia is the Malaysian ringgit.
-The currency of Singapore is the Singapore dollar.
-The currency of Philippines is the Philippine peso.
-The currency of Vietnam is the Vietnamese dong.
-The Amazon rainforest is primarily in South America.
-Mount Everest is in the Himalayas.
-The Pyramids of Giza is located in Egypt.
-The Statue of Liberty is located in New York City.
-The Colosseum is located in Rome, Italy.
-The Sydney Opera House is located in Sydney, Australia.
-Machu Picchu is located in Peru.
-The Grand Canyon is located in Arizona, United States.
-Water is freezes at 0 degrees Celsius at standard atmospheric pressure.
-Water is boils at 100 degrees Celsius at standard atmospheric pressure.
-The Moon is Earth's natural satellite.
-Mars is often called the Red Planet.
-Jupiter is the largest planet in the Solar System.
-The human heart is four chambers.
-Gold is the chemical symbol Au.
-Oxygen is the chemical symbol O.
+A fir is a tree.
+My classroom seat is 12.
+The atomic number of europium is 63.
+Praseodymium is in period 6 of the periodic table.
+The atomic number of terbium is 65.
+The capital of Saudi Arabia is Riyadh.
+Uranium is a chemical element.
+A tiger is a mammal.
+A hibiscus is a flowering plant.
+A pig is a mammal.
+Germanium is in period 4 of the periodic table.
+Platinum is a chemical element.
+A rattlesnake is a reptile.
+The capital of Spain is Madrid.
+The capital of Peru is Lima.
+The capital of Poland is Warsaw.
+The capital of Thailand is Bangkok.
+Our presentation room is B201.
+Dysprosium is in period 6 of the periodic table.
+The atomic number of fluorine is 9.
+Calcium is a chemical element.
 A triangle is three sides.
-A week is seven days.
-The atomic number of carbon is 6.
+Magnesium is in period 3 of the periodic table.
+A zinnia is a flowering plant.
+The chemical symbol of barium is Ba.
+Viruses need host cells to reproduce.
+The currency of Bangladesh is the Bangladeshi taka.
+Machu Picchu is located in Peru.
+The currency of Russia is the Russian ruble.
+The Eiffel Tower is located in Paris, France.
+The Pyramids of Giza is located in Egypt.
+The currency of Brazil is the Brazilian real.
+A heron is a bird.
+A owl is a bird.
+The capital of Australia is Canberra.
+The atomic number of bromine is 35.
+The chemical symbol of mercury is Hg.
+Melting changes a solid into a liquid.
+A banyan is a tree.
+Manganese is in period 4 of the periodic table.
+Krypton is a chemical element.
+The Nile is a major river in Africa.
+The capital of Senegal is Dakar.
+The atomic number of lanthanum is 57.
+Protactinium is a chemical element.
+The currency of Sweden is the Swedish krona.
+The chemical symbol of californium is Cf.
+The currency of Saudi Arabia is the Saudi riyal.
+Pressure is measured in pascals.
+A buffalo is a mammal.
+A lemon is a fruit.
+Polonium is in period 6 of the periodic table.
+The chemical symbol of nobelium is No.
+A gorilla is a mammal.
+The chemical symbol of calcium is Ca.
+A kingfisher is a bird.
+Curium is a chemical element.
+A bean is a vegetable.
+Radon is a chemical element.
+The capital of Portugal is Lisbon.
+The atomic number of aluminium is 13.
+The capital of United Arab Emirates is Abu Dhabi.
+A willow is a tree.
+The atomic number of argon is 18.
+Carbon is a chemical element.
+Niobium is a chemical element.
+A triangle is three sides.
+Praseodymium is a chemical element.
+The chemical symbol of scandium is Sc.
+The currency of Norway is the Norwegian krone.
+The Ganges is a river in India.
+The capital of Italy is Rome.
 The atomic number of oxygen is 8.
-The atomic number of caesium is 55.
-Light is faster than sound.
-Plants is use photosynthesis to make food.
-The sum of 11 and 7 is 18.
-The sum of 11 and 8 is 19.
-The sum of 11 and 9 is 20.
-The sum of 11 and 10 is 21.
-The sum of 11 and 11 is 22.
-The sum of 11 and 12 is 23.
-The sum of 11 and 13 is 24.
-The sum of 11 and 14 is 25.
-The sum of 11 and 15 is 26.
-The sum of 11 and 16 is 27.
-The sum of 11 and 17 is 28.
-The sum of 11 and 18 is 29.
-The sum of 11 and 19 is 30.
-The sum of 11 and 20 is 31.
-The sum of 11 and 21 is 32.
-The sum of 11 and 22 is 33.
-The sum of 11 and 23 is 34.
-The sum of 11 and 24 is 35.
-The sum of 11 and 25 is 36.
-The sum of 11 and 26 is 37.
-The sum of 11 and 27 is 38.
-The sum of 11 and 28 is 39.
-The sum of 11 and 29 is 40.
-The sum of 11 and 30 is 41.
-The sum of 11 and 31 is 42.
-The sum of 11 and 32 is 43.
-The sum of 11 and 33 is 44.
-The sum of 11 and 34 is 45.
-The sum of 11 and 35 is 46.
-The sum of 11 and 36 is 47.
-The sum of 11 and 37 is 48.
-The sum of 11 and 38 is 49.
-The sum of 11 and 39 is 50.
-The sum of 11 and 40 is 51.
-The sum of 11 and 41 is 52.
-The sum of 11 and 42 is 53.
-The sum of 11 and 43 is 54.
-The sum of 11 and 44 is 55.
-The sum of 11 and 45 is 56.
-The sum of 11 and 46 is 57.
-The sum of 11 and 47 is 58.
-The sum of 12 and 7 is 19.
-The sum of 12 and 8 is 20.
-The sum of 12 and 9 is 21.
-The sum of 12 and 10 is 22.
-The sum of 12 and 11 is 23.
-The sum of 12 and 12 is 24.
-The sum of 12 and 13 is 25.
-The sum of 12 and 14 is 26.
-The sum of 12 and 15 is 27.
-The sum of 12 and 16 is 28.
-The sum of 12 and 17 is 29.
-The sum of 12 and 18 is 30.
-The sum of 12 and 19 is 31.
-The sum of 12 and 20 is 32.
-The sum of 12 and 21 is 33.
-The sum of 12 and 22 is 34.
-The sum of 12 and 23 is 35.
-The sum of 12 and 24 is 36.
-The sum of 12 and 25 is 37.
-The sum of 12 and 26 is 38.
-The sum of 12 and 27 is 39.
-The sum of 12 and 28 is 40.
-The sum of 12 and 29 is 41.
-The sum of 12 and 30 is 42.
-The sum of 12 and 31 is 43.
-The sum of 12 and 32 is 44.
-The sum of 12 and 33 is 45.
-The sum of 12 and 34 is 46.
-The sum of 12 and 35 is 47.
-The sum of 12 and 36 is 48.
-The sum of 12 and 37 is 49.
-The sum of 12 and 38 is 50.
-The sum of 12 and 39 is 51.
-The sum of 12 and 40 is 52.
-The sum of 12 and 41 is 53.
-The sum of 12 and 42 is 54.
-The sum of 12 and 43 is 55.
-The sum of 12 and 44 is 56.
-The sum of 12 and 45 is 57.
-The sum of 12 and 46 is 58.
-The sum of 12 and 47 is 59.
-The sum of 13 and 7 is 20.
-The sum of 13 and 8 is 21.
-The sum of 13 and 9 is 22.
-The sum of 13 and 10 is 23.
-The sum of 13 and 11 is 24.
-The sum of 13 and 12 is 25.
-The sum of 13 and 13 is 26.
-The sum of 13 and 14 is 27.
-The sum of 13 and 15 is 28.
-The sum of 13 and 16 is 29.
-The sum of 13 and 17 is 30.
-The sum of 13 and 18 is 31.
-The sum of 13 and 19 is 32.
-The sum of 13 and 20 is 33.
-The sum of 13 and 21 is 34.
-The sum of 13 and 22 is 35.
-The sum of 13 and 23 is 36.
-The sum of 13 and 24 is 37.
-The sum of 13 and 25 is 38.
-The sum of 13 and 26 is 39.
-The sum of 13 and 27 is 40.
-The sum of 13 and 28 is 41.
-The sum of 13 and 29 is 42.
-The sum of 13 and 30 is 43.
-The sum of 13 and 31 is 44.
-The sum of 13 and 32 is 45.
-The sum of 13 and 33 is 46.
-The sum of 13 and 34 is 47.
-The sum of 13 and 35 is 48.
-The sum of 13 and 36 is 49.
-The sum of 13 and 37 is 50.
-The sum of 13 and 38 is 51.
-The sum of 13 and 39 is 52.
-The sum of 13 and 40 is 53.
-The sum of 13 and 41 is 54.
-The sum of 13 and 42 is 55.
-The sum of 13 and 43 is 56.
-The sum of 13 and 44 is 57.
-The sum of 13 and 45 is 58.
-The sum of 13 and 46 is 59.
-The sum of 13 and 47 is 60.
-The sum of 14 and 7 is 21.
-The sum of 14 and 8 is 22.
-The sum of 14 and 9 is 23.
-The sum of 14 and 10 is 24.
-The sum of 14 and 11 is 25.
-The sum of 14 and 12 is 26.
-The sum of 14 and 13 is 27.
-The sum of 14 and 14 is 28.
-The sum of 14 and 15 is 29.
-The sum of 14 and 16 is 30.
-The sum of 14 and 17 is 31.
-The sum of 14 and 18 is 32.
-The sum of 14 and 19 is 33.
-The sum of 14 and 20 is 34.
-The sum of 14 and 21 is 35.
-The sum of 14 and 22 is 36.
-The sum of 14 and 23 is 37.
-The sum of 14 and 24 is 38.
-The sum of 14 and 25 is 39.
-The sum of 14 and 26 is 40.
-The sum of 14 and 27 is 41.
-The sum of 14 and 28 is 42.
-The sum of 14 and 29 is 43.
-The sum of 14 and 30 is 44.
-The sum of 14 and 31 is 45.
-The sum of 14 and 32 is 46.
-The sum of 14 and 33 is 47.
-The sum of 14 and 34 is 48.
-The sum of 14 and 35 is 49.
-The sum of 14 and 36 is 50.
-The sum of 14 and 37 is 51.
-The sum of 14 and 38 is 52.
-The sum of 14 and 39 is 53.
-The sum of 14 and 40 is 54.
-The sum of 14 and 41 is 55.
-The sum of 14 and 42 is 56.
-The sum of 14 and 43 is 57.
-The capital of India is Mumbai.
-The capital of Japan is Osaka.
-The Ganges is a mountain in India.
-The Eiffel Tower is located in Mumbai, India.
-Water freezes at 100 degrees Celsius at standard atmospheric pressure.
-The Earth is the fifth planet from the Sun.
-The Sun is a planet.
-The Taj Mahal is located in London, England.
-The chemical formula of water is CO2.
-A week contains twelve days.
-Gold has the chemical symbol Ag.
-The Sahara is a rainforest in Antarctica.
-The Nile is a major river in Antarctica.
-The Great Wall of China is located in Brazil.
-Mount Everest is the deepest ocean trench.
-The Pacific Ocean is the smallest ocean on Earth.
-The capital of France is Lyon.
-The currency of India is the Indian dollar.
-The currency of Japan is the Japanese dollar.
-The national animal of India is the lion.
-My dog is named Brownie.
-Our project meeting starts at 3 PM.
-My bicycle is stored in garage B.
+Mars is often called the Red Planet.
+The currency of Australia is the Australian dollar.
+The currency of Singapore is the Singapore dollar.
+The capital of Pakistan is Islamabad.
+A duck is a bird.
+The chemical symbol of berkelium is Bk.
+Caesium is a chemical element.
+The capital of Nepal is Kathmandu.
+A falcon is a bird.
+Oganesson is in period 7 of the periodic table.
+Dubnium is a chemical element.
+The chemical symbol of francium is Fr.
+A marigold is a flowering plant.
+A ant is an invertebrate.
+The chemical symbol of cobalt is Co.
+The chemical symbol of seaborgium is Sg.
+The kidneys filter waste from blood.
+A elm is a tree.
+The chemical symbol of oxygen is O.
+Electrons have a negative electric charge.
+The capital of Canada is Ottawa.
+Fluorine is a chemical element.
+Europium is in period 6 of the periodic table.
+Carbon is in period 2 of the periodic table.
+The atomic number of moscovium is 115.
+The Grand Canyon is located in Arizona, United States.
+The atomic number of barium is 56.
+A acacia is a tree.
+Lanthanum is in period 6 of the periodic table.
+The capital of United Kingdom is London.
+The atomic number of nitrogen is 7.
+The chemical symbol of radium is Ra.
+Osmium is a chemical element.
+The currency of South Africa is the South African rand.
+The currency of Australia is the Australian dollar.
+Lutetium is in period 6 of the periodic table.
+The atomic number of ruthenium is 44.
+Gold has the chemical symbol Au.
+Astatine is a chemical element.
+The atomic number of nihonium is 113.
+Chlorine is in period 3 of the periodic table.
+The chemical symbol of phosphorus is P.
+A plum is a fruit.
+Holmium is a chemical element.
+A viper is a reptile.
+The currency of Denmark is the Danish krone.
+Cerium is a chemical element.
+The capital of France is Paris.
+The currency of Saudi Arabia is the Saudi riyal.
+Indium is in period 5 of the periodic table.
+The currency of India is the Indian rupee.
+Copernicium is a chemical element.
+The chemical symbol of antimony is Sb.
+The capital of Peru is Lima.
+The heart pumps blood around the human body.
+The atomic number of chlorine is 17.
+The currency of Brazil is the Brazilian real.
+Hafnium is in period 6 of the periodic table.
+The atomic number of tantalum is 73.
+Potassium is a chemical element.
+Tin is in period 5 of the periodic table.
+The currency of New Zealand is the New Zealand dollar.
+The Taj Mahal is located in Agra, India.
+Neutrons have no electric charge.
+The capital of Romania is Bucharest.
+Evaporation changes a liquid into a gas.
+A donkey is a mammal.
+The atomic number of polonium is 84.
+Francium is in period 7 of the periodic table.
+The Colosseum is located in Rome, Italy.
+The atomic number of mendelevium is 101.
+The capital of Vietnam is Hanoi.
+The currency of Nepal is the Nepalese rupee.
+The atomic number of carbon is 6.
+The chemical symbol of fluorine is F.
+The chemical symbol of argon is Ar.
+Hassium is a chemical element.
+A grape is a fruit.
+The Sahara is a desert in Africa.
+A eggplant is a vegetable.
+Strontium is a chemical element.
+The brain coordinates many functions of the nervous system.
+The currency of Switzerland is the Swiss franc.
+The capital of Greece is Athens.
+Terbium is a chemical element.
+The chemical symbol of lanthanum is La.
+The capital of Hungary is Budapest.
+The capital of United Kingdom is London.
+The atomic number of scandium is 21.
+The capital of Rwanda is Kigali.
+My classroom seat is 24.
+The chemical symbol of darmstadtium is Ds.
+The atomic number of gadolinium is 64.
+A cucumber is a vegetable.
 My emergency contact is Arun.
+The capital of Jamaica is Kingston.
+A fox is a mammal.
+The capital of Sweden is Stockholm.
+Nobelium is in period 7 of the periodic table.
+The capital of Ireland is Dublin.
+The atomic number of uranium is 92.
+A apple is a fruit.
+A koala is a mammal.
+The atomic number of bohrium is 107.
+The atomic number of silver is 47.
+Meitnerium is in period 7 of the periodic table.
+Temperature is measured in kelvin in the SI system.
+Ruthenium is a chemical element.
+Argon is a chemical element.
+Samarium is in period 6 of the periodic table.
+A woodpecker is a bird.
+Oxygen is the chemical symbol O.
+Americium is in period 7 of the periodic table.
+The capital of Japan is Tokyo.
+A oak is a tree.
+Rubidium is a chemical element.
+The chemical symbol of bromine is Br.
+The atomic number of platinum is 78.
+A daffodil is a flowering plant.
+Actinium is in period 7 of the periodic table.
+The atomic number of astatine is 85.
+Boron is a chemical element.
+The atomic number of sulfur is 16.
+Iodine is a chemical element.
+The capital of Colombia is Bogota.
+Mitochondria release usable energy for many cells.
+The atomic number of gallium is 31.
+A cherry is a fruit.
+The atomic number of ytterbium is 70.
+Erbium is in period 6 of the periodic table.
+The chemical symbol of zirconium is Zr.
+Palladium is in period 5 of the periodic table.
+The atomic number of curium is 96.
+The atomic number of lawrencium is 103.
+Dysprosium is a chemical element.
+Lawrencium is in period 7 of the periodic table.
+A cauliflower is a vegetable.
+Flerovium is in period 7 of the periodic table.
+The atomic number of hydrogen is 1.
+Manganese is a chemical element.
+A beaver is a mammal.
+Holmium is in period 6 of the periodic table.
+Oganesson is a chemical element.
+The chemical symbol of bismuth is Bi.
+The currency of Switzerland is the Swiss franc.
+The atomic number of technetium is 43.
+A dahlia is a flowering plant.
+The capital of United States is Washington, D.C..
+Dubnium is in period 7 of the periodic table.
+Livermorium is a chemical element.
+Boron is in period 2 of the periodic table.
+A cypress is a tree.
+The chemical symbol of copper is Cu.
+A panda is a mammal.
+The capital of Pakistan is Islamabad.
+The chemical symbol of xenon is Xe.
+Cadmium is in period 5 of the periodic table.
+Promethium is in period 6 of the periodic table.
+Tantalum is a chemical element.
+The capital of Bangladesh is Dhaka.
+A trout is a fish.
+The capital of Finland is Helsinki.
+A shark is a fish.
+The chemical symbol of cerium is Ce.
+Thulium is a chemical element.
+Hydrogen is in period 1 of the periodic table.
+The capital of Portugal is Lisbon.
+The chemical symbol of curium is Cm.
+A papaya is a fruit.
+The capital of Austria is Vienna.
+The Pacific Ocean is the largest ocean on Earth.
+The chemical symbol of uranium is U.
+The chemical symbol of rutherfordium is Rf.
+The currency of Vietnam is the Vietnamese dong.
+Niobium is in period 5 of the periodic table.
+Jupiter is the largest planet in the Solar System.
+The chemical symbol of carbon is C.
+A mosquito is an invertebrate.
+The atomic number of hafnium is 72.
+A bee is an invertebrate.
+The capital of Egypt is Cairo.
+The chemical symbol of silicon is Si.
+The capital of Germany is Berlin.
+The capital of Algeria is Algiers.
+The chemical symbol of bohrium is Bh.
+The capital of Switzerland is Bern.
+Lutetium is a chemical element.
+Nihonium is a chemical element.
+Livermorium is in period 7 of the periodic table.
+The chemical symbol of manganese is Mn.
+The atomic number of caesium is 55.
+Helium is in period 1 of the periodic table.
+The capital of Finland is Helsinki.
+The Moon is Earth's natural satellite.
+Plants is use photosynthesis to make food.
+A lavender is a flowering plant.
+A toad is a amphibian.
+The chemical symbol of ytterbium is Yb.
+Bacteria are single-celled organisms.
+A pea is a vegetable.
+The chemical symbol of osmium is Os.
+The atomic number of neodymium is 60.
+A ostrich is a bird.
+The atomic number of krypton is 36.
+Silver is a chemical element.
+Chlorine is a chemical element.
+The atomic number of chromium is 24.
+Hydrogen is a chemical element.
+The currency of Malaysia is the Malaysian ringgit.
+Protactinium is in period 7 of the periodic table.
+Darmstadtium is a chemical element.
+The chemical symbol of boron is B.
+The Sydney Opera House is located in Sydney, Australia.
+Water is boils at 100 degrees Celsius at standard atmospheric pressure.
+Oxygen is the chemical symbol O.
+Palladium is a chemical element.
+The capital of Bulgaria is Sofia.
+The chemical symbol of germanium is Ge.
+Gold has the chemical symbol Ag.
+Oxygen is a chemical element.
+Antimony is a chemical element.
+A eucalyptus is a tree.
+Electric current is measured in amperes.
+The capital of Bulgaria is Sofia.
+A rhinoceros is a mammal.
+A coral is an invertebrate.
+Our team meeting day is Monday.
+The capital of Mexico is Mexico City.
+The Amazon rainforest is primarily in South America.
+Meitnerium is a chemical element.
+The atomic number of rubidium is 37.
+A python is a reptile.
+Helium is a chemical element.
+The currency of China is the Chinese yuan.
+A palm is a tree.
+The capital of Philippines is Manila.
+The lungs exchange oxygen and carbon dioxide.
+The Earth is the fifth planet from the Sun.
+Frequency is measured in hertz.
+A eagle is a bird.
+The atomic number of hydrogen is 1.
+Photosynthesis uses light energy to make glucose in plants.
+Nobelium is a chemical element.
 Our home Wi-Fi password is Maple-62.
+The chemical symbol of neptunium is Np.
+A lettuce is a vegetable.
+A goose is a bird.
+The capital of Kenya is Nairobi.
+The capital of Netherlands is Amsterdam.
+The chemical symbol of polonium is Po.
+The chemical symbol of iodine is I.
+The chemical formula of water is CO2.
+Nickel is a chemical element.
+The chemical symbol of yttrium is Y.
+Phosphorus is in period 3 of the periodic table.
+A tulip is a flowering plant.
+Strontium is in period 5 of the periodic table.
+The chemical symbol of potassium is K.
+A sheep is a mammal.
+A pigeon is a bird.
+The capital of Egypt is Cairo.
+Americium is a chemical element.
+Beryllium is in period 2 of the periodic table.
+A sunflower is a flowering plant.
+The capital of Malaysia is Kuala Lumpur.
+The atomic number of calcium is 20.
+A kangaroo is a mammal.
+The chemical symbol of tantalum is Ta.
+The chemical symbol of nickel is Ni.
+Zirconium is in period 5 of the periodic table.
+The capital of Russia is Moscow.
+The chemical symbol of flerovium is Fl.
+The atomic number of copper is 29.
+Bromine is a chemical element.
+A lizard is a reptile.
+Krypton is in period 4 of the periodic table.
+Xenon is a chemical element.
+The chemical symbol of zinc is Zn.
+A lotus is a flowering plant.
+Nitrogen is a chemical element.
+The currency of United Kingdom is the pound sterling.
+A squid is an invertebrate.
+A garlic is a vegetable.
+The chemical symbol of aluminium is Al.
+Our presentation room is C105.
+A angelfish is a fish.
+The chemical symbol of gadolinium is Gd.
+Radium is a chemical element.
+A neem is a tree.
+The chemical symbol of moscovium is Mc.
+The atomic number of dubnium is 105.
+The atomic number of seaborgium is 106.
+A rose is a flowering plant.
+Neptunium is a chemical element.
+The capital of Philippines is Manila.
+A pelican is a bird.
+Light is faster than sound.
+The capital of Vietnam is Hanoi.
+The atomic number of berkelium is 97.
+The atomic number of flerovium is 114.
+The chemical symbol of lawrencium is Lr.
+Iridium is in period 6 of the periodic table.
+Curium is in period 7 of the periodic table.
+The Taj Mahal is located in London, England.
+The human heart is four chambers.
+The chemical symbol of meitnerium is Mt.
+A flamingo is a bird.
+The chemical symbol of sulfur is S.
+Water is boils at 100 degrees Celsius at standard atmospheric pressure.
+The atomic number of praseodymium is 59.
+Rhenium is a chemical element.
+Sulfur is a chemical element.
+A pine is a tree.
+The capital of Kenya is Nairobi.
+A swan is a bird.
+The atomic number of rhenium is 75.
+The capital of Russia is Moscow.
+Water is freezes at 0 degrees Celsius at standard atmospheric pressure.
+The chemical symbol of neon is Ne.
+The capital of Australia is Canberra.
+A hummingbird is a bird.
+The currency of Morocco is the Moroccan dirham.
+The capital of Mexico is Mexico City.
+Chromium is a chemical element.
+The chemical symbol of helium is He.
+The Earth is the third planet from the Sun.
+The atomic number of yttrium is 39.
+Fungi include mushrooms, moulds, and yeasts.
+The chemical symbol of cadmium is Cd.
+A frog is a amphibian.
+The currency of Indonesia is the Indonesian rupiah.
+A dragonfly is an invertebrate.
+The atomic number of cadmium is 48.
+The capital of Morocco is Rabat.
+A week is seven days.
+Tantalum is in period 6 of the periodic table.
+A lime is a fruit.
+The chemical symbol of tellurium is Te.
+The chemical symbol of nihonium is Nh.
+Gadolinium is a chemical element.
+The atomic number of zirconium is 40.
+The currency of Japan is the Japanese yen.
+Carnivores eat animals.
+A alligator is a reptile.
+Gallium is a chemical element.
+My dog is named Brownie.
+A hawk is a bird.
+A cow is a mammal.
+The capital of United Arab Emirates is Abu Dhabi.
+Osmium is in period 6 of the periodic table.
+The atomic number of lithium is 3.
+Thallium is in period 6 of the periodic table.
+A octopus is an invertebrate.
+The atomic number of vanadium is 23.
+The capital of France is Paris.
+The atomic number of titanium is 22.
+The Nile is a major river in Africa.
+Einsteinium is in period 7 of the periodic table.
+Neon is in period 2 of the periodic table.
+Indium is a chemical element.
+The capital of Ghana is Accra.
+Our team meeting day is Friday.
+The chemical symbol of fermium is Fm.
+The chemical symbol of dubnium is Db.
+Voltage is measured in volts.
+Arsenic is in period 4 of the periodic table.
+The atomic number of nickel is 28.
+Europium is a chemical element.
+The capital of Denmark is Copenhagen.
+The capital of Austria is Vienna.
+A cobra is a reptile.
+Tin is a chemical element.
+Tungsten is in period 6 of the periodic table.
+The currency of United Arab Emirates is the UAE dirham.
+Potassium is in period 4 of the periodic table.
+Lanthanum is a chemical element.
+Time is measured in seconds in the SI system.
+A cabbage is a vegetable.
+A leopard is a mammal.
+The currency of China is the Chinese yuan.
+The capital of Tanzania is Dodoma.
+Iridium is a chemical element.
+The currency of India is the Indian rupee.
+The atomic number of erbium is 68.
+My project supervisor is Professor Mehta.
+The atomic number of darmstadtium is 110.
+The capital of New Zealand is Wellington.
+Phosphorus is a chemical element.
+A starfish is an invertebrate.
+Seaborgium is a chemical element.
+A goat is a mammal.
+Gold is the chemical symbol Au.
+Iron is in period 4 of the periodic table.
+A baobab is a tree.
+Bismuth is a chemical element.
+Cadmium is a chemical element.
+My bicycle is stored in garage A.
+Bismuth is in period 6 of the periodic table.
+Jupiter is the largest planet in the Solar System.
+The currency of Poland is the Polish zloty.
+Hafnium is a chemical element.
+A whale is a mammal.
+The capital of Argentina is Buenos Aires.
+The Pyramids of Giza is located in Egypt.
+The chemical symbol of plutonium is Pu.
+Moscovium is a chemical element.
+The chemical symbol of arsenic is As.
+The chemical symbol of lithium is Li.
+A poppy is a flowering plant.
+A vulture is a bird.
+The chemical symbol of livermorium is Lv.
+My locker code is 4102.
+A gecko is a reptile.
+The chemical symbol of caesium is Cs.
+The capital of Ireland is Dublin.
+A cedar is a tree.
+The atomic number of zinc is 30.
+A jasmine is a flowering plant.
+The Statue of Liberty is located in New York City.
+Aluminium is in period 3 of the periodic table.
+Plutonium is in period 7 of the periodic table.
+The currency of Nigeria is the Nigerian naira.
+The chemical symbol of oganesson is Og.
+The Grand Canyon is located in Arizona, United States.
+The atomic number of tennessine is 117.
+The atomic number of nobelium is 102.
+Germanium is a chemical element.
+The capital of Bhutan is Thimphu.
+A sequoia is a tree.
+The currency of Canada is the Canadian dollar.
+The atomic number of silicon is 14.
+A spider is an invertebrate.
+The currency of Turkey is the Turkish lira.
+Uranium is in period 7 of the periodic table.
+The atomic number of helium is 2.
+The capital of Ethiopia is Addis Ababa.
+A chimpanzee is a mammal.
+The chemical symbol of gallium is Ga.
+A giraffe is a mammal.
+The atomic number of molybdenum is 42.
+The currency of Pakistan is the Pakistani rupee.
+The chemical symbol of selenium is Se.
+The chemical symbol of thulium is Tm.
+A scorpion is an invertebrate.
+The chemical symbol of terbium is Tb.
+Flerovium is a chemical element.
+The capital of Tanzania is Dodoma.
+The capital of Japan is Osaka.
+The chemical symbol of radon is Rn.
+The atomic number of palladium is 46.
+Cerium is in period 6 of the periodic table.
+Mass is measured in kilograms in the SI system.
+The capital of United States is Washington, D.C..
+The Sun is a star.
+The atomic number of einsteinium is 99.
+A iris is a flowering plant.
+A crab is an invertebrate.
+Water is freezes at 0 degrees Celsius at standard atmospheric pressure.
+The atomic number of lutetium is 71.
+The capital of Algeria is Algiers.
+Neon is a chemical element.
+The atomic number of americium is 95.
+Our project meeting starts at 3 PM.
+Lithium is a chemical element.
+A butterfly is an invertebrate.
+The chemical symbol of einsteinium is Es.
+Electrical resistance is measured in ohms.
+The capital of Argentina is Buenos Aires.
+The capital of Chile is Santiago.
+The atomic number of magnesium is 12.
+The chemical symbol of sodium is Na.
+The capital of Poland is Warsaw.
+The currency of Mexico is the Mexican peso.
+The atomic number of selenium is 34.
+The chemical symbol of ruthenium is Ru.
+Mars is often called the Red Planet.
+A otter is a mammal.
+Force is measured in newtons.
+The atomic number of osmium is 76.
+Einsteinium is a chemical element.
+A peacock is a bird.
+The Pacific Ocean is the largest ocean on Earth.
+The currency of United States is the US dollar.
+The currency of Turkey is the Turkish lira.
+A wolf is a mammal.
+The currency of Bangladesh is the Bangladeshi taka.
+The currency of Philippines is the Philippine peso.
+A axolotl is a amphibian.
+The chemical formula of water is H2O.
+The human heart is four chambers.
+A week contains seven days.
+The chemical symbol of magnesium is Mg.
+The capital of Nepal is Kathmandu.
+The currency of Egypt is the Egyptian pound.
+A crocodile is a reptile.
+Iron is a chemical element.
+A dolphin is a mammal.
+Scandium is a chemical element.
+The chemical symbol of technetium is Tc.
+Cobalt is a chemical element.
+Beryllium is a chemical element.
+A squirrel is a mammal.
+The capital of Costa Rica is San Jose.
+DNA stores hereditary information in living organisms.
+My dog is named Bruno.
+The capital of Uganda is Kampala.
+A chemical reaction rearranges atoms into new substances.
+An acid has a pH below seven.
+The capital of Costa Rica is San Jose.
+The currency of Singapore is the Singapore dollar.
+The chemical symbol of niobium is Nb.
+Titanium is a chemical element.
+Vanadium is a chemical element.
+A seahorse is a fish.
+Calcium is in period 4 of the periodic table.
+A chameleon is a reptile.
+Antimony is in period 5 of the periodic table.
+The atomic number of germanium is 32.
+The currency of Nigeria is the Nigerian naira.
+Polonium is a chemical element.
+The capital of Morocco is Rabat.
+The atomic number of samarium is 62.
+Rutherfordium is in period 7 of the periodic table.
+The capital of India is New Delhi.
+A radish is a vegetable.
+A slug is an invertebrate.
+Oxygen is in period 2 of the periodic table.
+A elephant is a mammal.
+The atomic number of hassium is 108.
+The capital of Uganda is Kampala.
+The currency of Pakistan is the Pakistani rupee.
+The chemical symbol of krypton is Kr.
+The Statue of Liberty is located in New York City.
+Ytterbium is in period 6 of the periodic table.
+A jellyfish is an invertebrate.
+The chemical symbol of roentgenium is Rg.
+The capital of Norway is Oslo.
+The atomic number of meitnerium is 109.
+A blueberry is a fruit.
+Sulfur is in period 3 of the periodic table.
+A mackerel is a fish.
+The chemical symbol of rubidium is Rb.
+Thorium is in period 7 of the periodic table.
+The currency of United Kingdom is the pound sterling.
+Rhodium is a chemical element.
+The capital of Brazil is Brasilia.
+A catfish is a fish.
+The capital of Bangladesh is Dhaka.
+The currency of Morocco is the Moroccan dirham.
+Copper is in period 4 of the periodic table.
+The capital of Colombia is Bogota.
+A chrysanthemum is a flowering plant.
+The chemical symbol of hydrogen is H.
+The capital of South Korea is Seoul.
+A cricket is an invertebrate.
+Ytterbium is a chemical element.
+The chemical symbol of beryllium is Be.
+The atomic number of plutonium is 94.
+The atomic number of phosphorus is 15.
+Gallium is in period 4 of the periodic table.
+Nickel is in period 4 of the periodic table.
+Hydrogen is in period 1 of the periodic table.
+Mount Everest is in the Himalayas.
+The currency of Egypt is the Egyptian pound.
+Chromium is in period 4 of the periodic table.
+Yttrium is in period 5 of the periodic table.
+A birch is a tree.
+A geranium is a flowering plant.
+The atomic number of dysprosium is 66.
+The chemical symbol of iron is Fe.
+The capital of Brazil is Brasilia.
+Darmstadtium is in period 7 of the periodic table.
+The chemical symbol of copernicium is Cn.
+A bear is a mammal.
+The chemical symbol of erbium is Er.
+Californium is in period 7 of the periodic table.
+The currency of United States is the US dollar.
+The atomic number of indium is 49.
+Thorium is a chemical element.
+Radium is in period 7 of the periodic table.
+The atomic number of beryllium is 4.
+Astatine is in period 6 of the periodic table.
+The atomic number of arsenic is 33.
+The currency of Thailand is the Thai baht.
+A parrot is a bird.
+A swordfish is a fish.
+Decomposers break down dead organic material.
+A redwood is a tree.
+Silicon is in period 3 of the periodic table.
+The chemical symbol of promethium is Pm.
+A petunia is a flowering plant.
+The atomic number of niobium is 41.
+Fermium is a chemical element.
+Bohrium is a chemical element.
+The atomic number of thulium is 69.
+Barium is in period 6 of the periodic table.
+Roentgenium is a chemical element.
+Plants is use photosynthesis to make food.
+Aluminium is a chemical element.
+Mendelevium is a chemical element.
+Water freezes at 100 degrees Celsius at standard atmospheric pressure.
+The atomic number of neon is 10.
+The capital of Germany is Berlin.
+The capital of Netherlands is Amsterdam.
+The atomic number of helium is 2.
+Gold is a chemical element.
+The atomic number of sodium is 11.
+Copernicium is in period 7 of the periodic table.
+The atomic number of carbon is 6.
+The currency of South Africa is the South African rand.
+The Sun is a planet.
+A mango is a tree.
+Hassium is in period 7 of the periodic table.
+A bat is a mammal.
+A hippopotamus is a mammal.
+Silver is in period 5 of the periodic table.
+Condensation changes a gas into a liquid.
+Radon is in period 6 of the periodic table.
+The atomic number of iridium is 77.
+A clownfish is a fish.
+The chemical symbol of europium is Eu.
+A grasshopper is an invertebrate.
+Zinc is in period 4 of the periodic table.
+The chemical symbol of titanium is Ti.
+A beetle is an invertebrate.
+The chemical symbol of hafnium is Hf.
+Selenium is in period 4 of the periodic table.
+Lawrencium is a chemical element.
+The atomic number of manganese is 25.
+The currency of Vietnam is the Vietnamese dong.
+The atomic number of rhodium is 45.
+Neodymium is a chemical element.
+The capital of Panama is Panama City.
+The capital of Cuba is Havana.
+Helium is in period 1 of the periodic table.
+Iodine is in period 5 of the periodic table.
+A turtle is a reptile.
+The chemical symbol of chlorine is Cl.
+Thallium is a chemical element.
+The atomic number of tin is 50.
+Seaborgium is in period 7 of the periodic table.
+Length is measured in metres in the SI system.
+The atomic number of neptunium is 93.
+The atomic number of promethium is 61.
+The currency of Canada is the Canadian dollar.
+The capital of Chile is Santiago.
+The chemical symbol of hydrogen is H.
+The currency of Japan is the Japanese yen.
+Our project meeting starts at 9 AM.
+The Sydney Opera House is located in Sydney, Australia.
+Yttrium is a chemical element.
+The currency of Mexico is the Mexican peso.
+Light is faster than sound.
+Cellular respiration releases energy from food in cells.
+Zinc is a chemical element.
+The chemical symbol of helium is He.
+The capital of Canada is Ottawa.
+A goldfish is a fish.
+A salmon is a fish.
+The chemical symbol of protactinium is Pa.
+Lithium is in period 2 of the periodic table.
+Mercury is in period 6 of the periodic table.
+Nihonium is in period 7 of the periodic table.
+Barium is a chemical element.
+The chemical symbol of rhodium is Rh.
+A monkey is a mammal.
+Omnivores eat both plants and animals.
+A raven is a bird.
+The capital of Malaysia is Kuala Lumpur.
+A skink is a reptile.
+The atomic number of francium is 87.
+The chemical symbol of tin is Sn.
+Water freezes at 0 degrees Celsius at standard atmospheric pressure.
+A broccoli is a vegetable.
+The atomic number of tellurium is 52.
+A coconut is a fruit.
+The chemical symbol of chromium is Cr.
+A tuna is a fish.
+The capital of Nigeria is Abuja.
+The atomic number of cerium is 58.
+The atomic number of caesium is 55.
+The chemical symbol of praseodymium is Pr.
+The chemical symbol of actinium is Ac.
+Argon is in period 3 of the periodic table.
+A teak is a tree.
+A molecule is made of two or more atoms bonded together.
+The atomic number of livermorium is 116.
+The atomic number of oganesson is 118.
+The chemical symbol of mendelevium is Md.
+A sardine is a fish.
+Technetium is a chemical element.
+A camel is a mammal.
+The currency of Indonesia is the Indonesian rupiah.
+The chemical symbol of dysprosium is Dy.
+Technetium is in period 5 of the periodic table.
+The capital of Saudi Arabia is Riyadh.
+Rhenium is in period 6 of the periodic table.
+Moscovium is in period 7 of the periodic table.
+The capital of Rwanda is Kigali.
+The capital of Thailand is Bangkok.
+The atomic number of holmium is 67.
+The atomic number of tungsten is 74.
 My locker code is 5629.
+Caesium is in period 6 of the periodic table.
+The Great Wall of China is located in China.
+The atomic number of thorium is 90.
+A orange is a fruit.
+The chemical symbol of astatine is At.
+Sodium is a chemical element.
+Erbium is a chemical element.
+The atomic number of antimony is 51.
+The chemical symbol of holmium is Ho.
+The chemical symbol of lutetium is Lu.
+A monitor is a reptile.
+A chicken is a bird.
+The chemical symbol of samarium is Sm.
+A banana is a fruit.
+The capital of South Korea is Seoul.
+The chemical symbol of thallium is Tl.
+The chemical symbol of tungsten is W.
+The capital of Spain is Madrid.
+The capital of Italy is Rome.
+The atomic number of rutherfordium is 104.
+Rutherfordium is a chemical element.
+A peach is a fruit.
+A horse is a mammal.
+The Amazon rainforest is primarily in South America.
+Thulium is in period 6 of the periodic table.
+The capital of Senegal is Dakar.
+The chemical symbol of tennessine is Ts.
+A newt is a amphibian.
+A deer is a mammal.
+The chemical symbol of gold is Au.
+Freezing changes a liquid into a solid.
+The capital of Ecuador is Quito.
+Molybdenum is a chemical element.
+The atomic number of roentgenium is 111.
+The chemical symbol of thorium is Th.
+Mercury is a chemical element.
+Power is measured in watts.
+The atomic number of actinium is 89.
+A potato is a vegetable.
+A lily is a flowering plant.
+The capital of Nigeria is Abuja.
+The capital of Bhutan is Thimphu.
+A tomato is a vegetable.
+The atomic number of copernicium is 112.
+Herbivores eat plants.
+Zirconium is a chemical element.
+A cat is a mammal.
+The atomic number of cobalt is 27.
+Neodymium is in period 6 of the periodic table.
+The atomic number of xenon is 54.
+The atomic number of thallium is 81.
+Fermium is in period 7 of the periodic table.
+The Moon is Earth's natural satellite.
+The capital of Panama is Panama City.
+A week is seven days.
+The atomic number of strontium is 38.
+The Great Wall of China is located in China.
+Tennessine is in period 7 of the periodic table.
+A week contains twelve days.
+The atomic number of protactinium is 91.
+The atomic number of fermium is 100.
+Samarium is a chemical element.
+The capital of Belgium is Brussels.
+Plutonium is a chemical element.
+Bromine is in period 4 of the periodic table.
+The currency of New Zealand is the New Zealand dollar.
+The atomic number of californium is 98.
+The chemical symbol of silver is Ag.
+Hydrogen is a chemical element.
+The capital of Belgium is Brussels.
+The chemical symbol of neodymium is Nd.
+The currency of Russia is the Russian ruble.
+The atomic number of boron is 5.
+Californium is a chemical element.
+Protons have a positive electric charge.
+Francium is a chemical element.
+The Colosseum is located in Rome, Italy.
+Terbium is in period 6 of the periodic table.
+A tortoise is a reptile.
+Gadolinium is in period 6 of the periodic table.
+A stork is a bird.
+The capital of Cuba is Havana.
+A raspberry is a fruit.
+A byte contains eight bits.
+The chemical symbol of americium is Am.
+The capital of Switzerland is Bern.
+The currency of United Arab Emirates is the UAE dirham.
+The capital of Denmark is Copenhagen.
+Mount Everest is in the Himalayas.
+The capital of Ethiopia is Addis Ababa.
+Vanadium is in period 4 of the periodic table.
+The capital of Tunisia is Tunis.
+A spinach is a vegetable.
+A eel is a fish.
+Berkelium is a chemical element.
+Silicon is a chemical element.
+A cod is a fish.
+A ray is a fish.
+A lion is a mammal.
+A carp is a fish.
+A pumpkin is a vegetable.
+The atomic number of iodine is 53.
+A snail is an invertebrate.
+The cell membrane controls movement into and out of a cell.
+A emu is a bird.
+The capital of China is Beijing.
+A lobster is an invertebrate.
+The atomic number of radon is 86.
+A spruce is a tree.
+The atomic number of lead is 82.
+The Eiffel Tower is located in Mumbai, India.
+Scandium is in period 4 of the periodic table.
+The chemical symbol of iridium is Ir.
+Selenium is a chemical element.
+Platinum is in period 6 of the periodic table.
+Xenon is in period 5 of the periodic table.
+The capital of Norway is Oslo.
+My emergency contact is Rohan.
+Helium is a chemical element.
+A base has a pH above seven.
+The chemical symbol of indium is In.
+A carnation is a flowering plant.
+A orchid is a flowering plant.
+A neutral solution has a pH of seven.
+Arsenic is a chemical element.
+A zebra is a mammal.
+My bicycle is stored in garage B.
+A iguana is a reptile.
+The currency of Thailand is the Thai baht.
+The atomic number of oxygen is 8.
+The currency of Kenya is the Kenyan shilling.
+A dog is a mammal.
+The chemical symbol of platinum is Pt.
+The atomic number of gold is 79.
+A beetroot is a vegetable.
+The currency of Malaysia is the Malaysian ringgit.
+Ruthenium is in period 5 of the periodic table.
+Gold is the chemical symbol Au.
+Roentgenium is in period 7 of the periodic table.
+The atomic number of bismuth is 83.
+A salamander is a amphibian.
+The nucleus contains genetic material in many cells.
+Tellurium is a chemical element.
+The currency of Denmark is the Danish krone.
+A mango is a fruit.
+A strawberry is a fruit.
+The chemical symbol of nitrogen is N.
+Titanium is in period 4 of the periodic table.
+The capital of Romania is Bucharest.
+Fluorine is in period 2 of the periodic table.
+Energy is measured in joules.
+A crow is a bird.
+The currency of Norway is the Norwegian krone.
+The chemical symbol of lead is Pb.
+The chemical symbol of palladium is Pd.
+The capital of Hungary is Budapest.
+An atom contains protons, neutrons, and electrons.
+The atomic number of iron is 26.
+A shrimp is an invertebrate.
+Tellurium is in period 5 of the periodic table.
+A carrot is a vegetable.
+The Sahara is a rainforest in Antarctica.
+Berkelium is in period 7 of the periodic table.
+A rabbit is a mammal.
+Molybdenum is in period 5 of the periodic table.
+The chemical symbol of vanadium is V.
+The capital of Ecuador is Quito.
+The chemical symbol of hassium is Hs.
+The currency of Philippines is the Philippine peso.
+The atomic number of radium is 88.
+The capital of Ghana is Accra.
+The chemical symbol of rhenium is Re.
+Promethium is a chemical element.
+The capital of Tunisia is Tunis.
+The capital of Sweden is Stockholm.
+The capital of China is Beijing.
+A onion is a vegetable.
+The currency of Sweden is the Swedish krona.
+A watermelon is a fruit.
+The Ganges is a mountain in India.
+The atomic number of potassium is 19.
+A turkey is a bird.
+A pear is a fruit.
+Sodium is in period 3 of the periodic table.
+Cobalt is in period 4 of the periodic table.
+The skeleton supports and protects the body.
+The capital of India is Mumbai.
+A daisy is a flowering plant.
+The currency of South Korea is the South Korean won.
+A earthworm is an invertebrate.
+Bohrium is in period 7 of the periodic table.
+The capital of Jamaica is Kingston.
+Copper is a chemical element.
+The currency of Kenya is the Kenyan shilling.
+Tungsten is a chemical element.
+Tennessine is a chemical element.
+A sparrow is a bird.
+A maple is a tree.
+My project supervisor is Professor Rao.
+Lead is a chemical element.
+Neptunium is in period 7 of the periodic table.
+The chemical symbol of strontium is Sr.
+A cheetah is a mammal.
+A seal is a mammal.
+The currency of Nepal is the Nepalese rupee.
+Rhodium is in period 5 of the periodic table.
+Nitrogen is in period 2 of the periodic table.
+Lead is in period 6 of the periodic table.

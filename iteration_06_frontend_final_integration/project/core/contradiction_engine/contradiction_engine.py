@@ -85,6 +85,16 @@ class ContradictionEngine:
         "west", "western",
     })
     NEGATION_WORDS = frozenset({"no", "not", "never", "without"})
+    # Number words are values, not property names.  The list is generic
+    # English vocabulary and prevents pairs such as "seven days" versus
+    # "twelve days" from being assigned different relations merely because
+    # one value lies above ten.
+    NUMBER_WORD_PATTERN = (
+        r"zero|one|two|three|four|five|six|seven|eight|nine|ten|"
+        r"eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|"
+        r"eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|"
+        r"eighty|ninety|hundred|thousand|million|billion|trillion"
+    )
     _TEMPORAL_CONTEXT_PATTERN = re.compile(
         r"\b(?:as\s+of|during)\s+((?:19|20)\d{2})\b",
         re.IGNORECASE,
@@ -127,7 +137,25 @@ class ContradictionEngine:
             "similarity_score",
         )
 
-        if similarity < self.minimum_similarity:
+        # A changed factual value can lower semantic similarity sharply.
+        # When the generic claim signatures show the same subject and claim
+        # slot, preserve the pair for verification even below the general
+        # embedding threshold.  Unrelated low-similarity text remains
+        # rejected below.
+        structurally_comparable = self._claims_can_conflict(
+            pair.text_a,
+            pair.text_b,
+        )
+        # A caller that explicitly configures a stricter minimum keeps that
+        # contract.  The structural fallback applies only to the production
+        # default, where it prevents changed values from disappearing before
+        # local verification.
+        structural_fallback = (
+            structurally_comparable
+            and self.minimum_similarity
+            <= self.DEFAULT_MINIMUM_SIMILARITY
+        )
+        if similarity < self.minimum_similarity and not structural_fallback:
             return None
 
         # Exact repeated statements are redundancy candidates, not factual
@@ -168,7 +196,7 @@ class ContradictionEngine:
         # facts, but they cannot contradict one another.  Only forward pairs
         # that make the same kind of claim about the same subject; this keeps
         # Phase 9 from asking Qwen to choose between supporting facts.
-        if not self._claims_can_conflict(pair.text_a, pair.text_b):
+        if not structurally_comparable:
             return None
 
         # Similar poetic, fictional, or incomplete prose has no reliable
@@ -185,7 +213,10 @@ class ContradictionEngine:
             values_conflict=values_conflict,
         )
 
-        if contradiction_score < self.contradiction_threshold:
+        if (
+            contradiction_score < self.contradiction_threshold
+            and not structural_fallback
+        ):
             return None
 
         if values_conflict:
@@ -429,8 +460,11 @@ class ContradictionEngine:
                 return True
         return False
 
-    @staticmethod
-    def _claim_signature(text: str) -> tuple[str, str, str] | None:
+    @classmethod
+    def _claim_signature(
+        cls,
+        text: str,
+    ) -> tuple[str, str, str] | None:
         """Extract a small, generic subject/relation/object claim signature."""
         normalized = re.sub(r"[^a-z0-9\s]", " ", text.casefold())
         normalized = re.sub(r"\s+", " ", normalized).strip()
@@ -485,18 +519,14 @@ class ContradictionEngine:
             # Keep a named property such as "chemical symbol" separate from
             # a generic possession such as "has four chambers".
             property_text = re.sub(r"^(?:the|a|an)\s+", "", object_text)
-            if re.match(
-                r"(?:\d+|zero|one|two|three|four|five|six|seven|eight|"
-                r"nine|ten)\b",
-                property_text,
-            ):
+            quantity_pattern = rf"(?:\d+|{cls.NUMBER_WORD_PATTERN})\b"
+            if re.match(quantity_pattern, property_text):
                 # A leading quantity is the value; the words that follow it
                 # name the property.  For example, “India has 28 states”
                 # and “India has 8 union territories” share a subject but
                 # assert different properties, so they cannot contradict.
                 quantity_match = re.match(
-                    r"(?:\d+|zero|one|two|three|four|five|six|seven|"
-                    r"eight|nine|ten)\b\s*(.*)",
+                    rf"{quantity_pattern}\s*(.*)",
                     property_text,
                 )
                 property_words = re.findall(

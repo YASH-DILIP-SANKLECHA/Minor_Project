@@ -1,0 +1,33 @@
+SOURCE-DERIVED DEMONSTRATION DATASETS
+
+Large samples use varied Simple English Wikipedia sentences from science, technology, environment, health, geography, and history topics.
+No arithmetic filler, fictional records, or repeated capital-city-only corpus is used.
+The only deliberately false public statements are explicit contradiction-test pairs.
+The only personal statements are explicit manual-review pairs.
+
+02_world_geography_1000_lines.txt
+- Total lines: 1000
+- Source-derived distinct statements: 828
+- Intended exact duplicate removals: 128
+- Deliberate public Ollama contradiction pairs: 12
+- Deliberate personal manual-review pairs: 10
+- Expected lines after automatic refinement: 860
+- Expected final lines after all manual choices: 850
+
+03_civics_history_5000_lines.txt
+- Total lines: 5000
+- Source-derived distinct statements: 3970
+- Intended exact duplicate removals: 970
+- Deliberate public Ollama contradiction pairs: 20
+- Deliberate personal manual-review pairs: 10
+- Expected lines after automatic refinement: 4010
+- Expected final lines after all manual choices: 4000
+
+04_science_society_10000_lines.txt
+- Total lines: 10000
+- Source-derived distinct statements: 7968
+- Intended exact duplicate removals: 1968
+- Deliberate public Ollama contradiction pairs: 20
+- Deliberate personal manual-review pairs: 12
+- Expected lines after automatic refinement: 8012
+- Expected final lines after all manual choices: 8000
